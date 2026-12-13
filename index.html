@@ -6,7 +6,7 @@
 <style>
   @page {
     size: A4;
-    margin: 11mm 11mm 12mm 11mm;
+    margin: 10.5mm 10.5mm 11.5mm 10.5mm;
   }
   * {
     box-sizing: border-box;
@@ -19,16 +19,16 @@
     background: #ffffff;
     color: #0f172a;
     font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
-    font-size: 13px;
-    line-height: 1.46;
+    font-size: 12.8px;
+    line-height: 1.44;
   }
   .container { width: 100%; max-width: 100%; }
   .avoid-break { break-inside: avoid; page-break-inside: avoid; }
   .page-break { break-before: page; page-break-before: always; }
   h2.sec-title {
-    font-size: 16.5px;
+    font-size: 16px;
     font-weight: 800;
-    margin: 0 0 10px 0;
+    margin: 0 0 9px 0;
     padding-left: 10px;
     border-left: 4px solid #1d4ed8;
     color: #0f172a;
@@ -36,7 +36,7 @@
     page-break-after: avoid;
   }
   h3 {
-    font-size: 14px;
+    font-size: 13.5px;
     font-weight: 800;
     margin: 0 0 8px 0;
     color: #0f172a;
@@ -61,25 +61,25 @@
   .badge-primary { background: #1d4ed8; color: #fff; padding: 3px 10px; border-radius: 999px; font-size: 11px; font-weight: 700; }
   .badge-green { background: #15803d; color: #fff; padding: 3px 10px; border-radius: 999px; font-size: 11px; font-weight: 700; }
   .badge-outline { border: 1px solid #cbd5e1; color: #334155; padding: 3px 10px; border-radius: 999px; font-size: 11px; font-weight: 600; background: #fff; }
-  h1 { margin: 4px 0 5px 0; font-size: 23px; font-weight: 800; letter-spacing: -0.02em; color: #0f172a; }
+  h1 { margin: 4px 0 5px 0; font-size: 22.5px; font-weight: 800; letter-spacing: -0.02em; color: #0f172a; }
   .subtitle { margin: 0; font-size: 12.5px; color: #334155; }
   .kpi-grid { display: grid; grid-template-columns: repeat(4, 1fr); gap: 9px; margin-top: 11px; padding-top: 11px; border-top: 1px solid #cbd5e1; }
   .kpi-box { background: #fff; border: 1px solid #cbd5e1; border-top: 3px solid #1d4ed8; border-radius: 9px; padding: 8px 10px; }
   .kpi-label { font-size: 10.5px; color: #475569; font-weight: 600; }
-  .kpi-val { font-size: 17px; font-weight: 800; margin-top: 2px; }
+  .kpi-val { font-size: 16.5px; font-weight: 800; margin-top: 2px; }
   .kpi-sub { font-size: 10.5px; font-weight: 500; color: #64748b; }
   .grid-3 { display: grid; grid-template-columns: repeat(3, 1fr); gap: 10px; }
   .grid-2 { display: grid; grid-template-columns: repeat(2, 1fr); gap: 10px; }
   .sub-box { background: #fff; border: 1px solid #cbd5e1; border-radius: 9px; padding: 9px 11px; }
   .sub-box-primary { background: #eff6ff; border: 2px solid #1d4ed8; border-radius: 9px; padding: 9px 11px; }
-  .card { background: #fff; border: 1px solid #cbd5e1; border-radius: 10px; padding: 11px 12px; box-shadow: 0 1px 2px rgba(15,23,42,0.04); }
+  .card { background: #fff; border: 1px solid #cbd5e1; border-radius: 10px; padding: 10px 12px; box-shadow: 0 1px 2px rgba(15,23,42,0.04); }
   .card-head { display: flex; justify-content: space-between; align-items: center; gap: 8px; margin-bottom: 5px; }
-  .card-title { font-size: 13px; font-weight: 800; color: #0f172a; }
-  .card-bias { font-size: 10.5px; font-weight: 700; padding: 2px 8px; border-radius: 999px; white-space: nowrap; }
-  .card-cat { font-size: 11.5px; color: #334155; margin-bottom: 7px; }
-  .card-scenarios { display: flex; flex-direction: column; gap: 5px; font-size: 11.5px; }
-  .scen-bull { background: #f0fdf4; border: 1px solid #bbf7d0; border-radius: 7px; padding: 6px 8px; }
-  .scen-bear { background: #fef2f2; border: 1px solid #fecaca; border-radius: 7px; padding: 6px 8px; }
+  .card-title { font-size: 12.8px; font-weight: 800; color: #0f172a; }
+  .card-bias { font-size: 10.2px; font-weight: 700; padding: 2px 8px; border-radius: 999px; white-space: nowrap; }
+  .card-cat { font-size: 11.2px; color: #334155; margin-bottom: 6px; }
+  .card-scenarios { display: flex; flex-direction: column; gap: 5px; font-size: 11.2px; }
+  .scen-bull { background: #f0fdf4; border: 1px solid #bbf7d0; border-radius: 7px; padding: 5.5px 8px; }
+  .scen-bear { background: #fef2f2; border: 1px solid #fecaca; border-radius: 7px; padding: 5.5px 8px; }
   .scen-text { color: #1e293b; }
   .bull { color: #15803d; font-weight: 800; }
   .bear { color: #b91c1c; font-weight: 800; }
@@ -92,28 +92,35 @@
   .cb-time { background: #e2e8f0; color: #0f172a; padding: 2px 6px; border-radius: 5px; font-size: 10px; font-weight: 700; }
   .cb-rate { font-size: 17px; font-weight: 800; }
 
-  .cat-block { margin-bottom: 13px; }
+  .cftc-row { display: grid; grid-template-columns: 125px 1fr 58px; align-items: center; gap: 8px; margin-bottom: 5px; font-size: 11px; }
+  .cftc-label { font-weight: 700; }
+  .cftc-track { position: relative; height: 14px; background: #fff; border: 1px solid #cbd5e1; border-radius: 4px; overflow: hidden; display: flex; align-items: center; }
+  .cftc-zero { position: absolute; left: 50%; top: 0; bottom: 0; width: 1.5px; background: #64748b; }
+  .cftc-bar { height: 9px; border-radius: 2px; }
+  .cftc-val { text-align: right; font-family: ui-monospace, monospace; font-weight: 800; }
+
+  .cat-block { margin-bottom: 12px; }
   .cat-header {
     display: flex; justify-content: space-between; align-items: center;
     background: #1e293b; color: #fff; padding: 6px 10px; border-radius: 7px 7px 0 0;
     font-size: 12px; font-weight: 800; break-after: avoid; page-break-after: avoid;
   }
   .cat-count { background: rgba(255,255,255,0.18); padding: 1px 8px; border-radius: 999px; font-size: 10.5px; font-weight: 600; }
-  table { width: 100%; border-collapse: collapse; font-size: 10.5px; background: #fff; border: 1px solid #cbd5e1; }
-  th { text-align: left; color: #334155; background: #e2e8f0; border-bottom: 1.5px solid #94a3b8; padding: 5px 7px; font-weight: 800; }
-  td { border-bottom: 1px solid #e2e8f0; padding: 4px 7px; vertical-align: top; }
+  table { width: 100%; border-collapse: collapse; font-size: 10px; background: #fff; border: 1px solid #cbd5e1; }
+  th { text-align: left; color: #334155; background: #e2e8f0; border-bottom: 1.5px solid #94a3b8; padding: 4.5px 6px; font-weight: 800; }
+  td { border-bottom: 1px solid #e2e8f0; padding: 3.5px 6px; vertical-align: top; }
   tbody tr:nth-child(even) { background: #f8fafc; }
   tbody tr.row-high { background: #fef2f2 !important; }
   tr { break-inside: avoid; page-break-inside: avoid; }
 
-  .news-card { background: #fff; border: 1px solid #cbd5e1; border-left: 4px solid #1d4ed8; border-radius: 10px; padding: 11px 13px; margin-bottom: 10px; }
+  .news-card { background: #fff; border: 1px solid #cbd5e1; border-left: 4px solid #1d4ed8; border-radius: 10px; padding: 10.5px 12.5px; margin-bottom: 9.5px; }
   .news-card-high { border-left-color: #dc2626; }
-  .news-head { display: flex; justify-content: space-between; align-items: center; gap: 8px; margin-bottom: 5px; }
-  .news-title { font-size: 13px; font-weight: 800; color: #0f172a; }
-  .news-when { font-size: 10.5px; font-weight: 700; padding: 2px 8px; border-radius: 999px; background: #f1f5f9; border: 1px solid #cbd5e1; white-space: nowrap; }
-  .news-desc { font-size: 11.5px; color: #334155; margin-bottom: 7px; }
-  .impact-grid { display: grid; grid-template-columns: repeat(2, 1fr); gap: 6px; font-size: 11px; }
-  .impact-item { background: #f8fafc; border: 1px solid #e2e8f0; border-radius: 6px; padding: 5.5px 8px; }
+  .news-head { display: flex; justify-content: space-between; align-items: center; gap: 8px; margin-bottom: 4px; }
+  .news-title { font-size: 12.8px; font-weight: 800; color: #0f172a; }
+  .news-when { font-size: 10.2px; font-weight: 700; padding: 2px 8px; border-radius: 999px; background: #f1f5f9; border: 1px solid #cbd5e1; white-space: nowrap; }
+  .news-desc { font-size: 11.2px; color: #334155; margin-bottom: 6px; }
+  .impact-grid { display: grid; grid-template-columns: repeat(2, 1fr); gap: 6px; font-size: 10.8px; }
+  .impact-item { background: #f8fafc; border: 1px solid #e2e8f0; border-radius: 6px; padding: 5px 8px; }
 </style>
 </head>
 <body>
@@ -122,16 +129,16 @@
   <!-- ==================== PÁGINA 1: PORTADA, RESACA Y BANCOS CENTRALES ==================== -->
   <div class="hero avoid-break">
     <div class="badges">
-      <span class="badge-primary">H.C.A • Informe Semanal Multiagente</span>
-      <span class="badge-green">Auditado Red-Team (4 Agentes)</span>
+      <span class="badge-primary">H.C.A • Informe Semanal Completo</span>
+      <span class="badge-green">300 Eventos Investing.com + 4 Agentes</span>
       <span class="badge-outline">14 – 20 Dic 2026 (Hora Madrid UTC+1)</span>
     </div>
     <h1>REPORTE SEMANA 14 AL 20 DIC H.C.A</h1>
-    <p class="subtitle">Elaborado por equipo de 4 agentes (Macroeconomía, Geopolítica, Riesgo/Trades y Auditoría de Fallos) con datos de Investing.com (Lun–Mié), consenso oficial (Jue–Vie) y pulso de X (11–13 dic). <strong>Confirmado: NO hay publicación de PCE esta semana (sale el 23 dic).</strong></p>
+    <p class="subtitle">Calendario económico completo de Investing.com (300 eventos de lunes a sábado) analizado por 4 agentes (Macroeconomía, Geopolítica, Riesgo/Trades y Auditoría Red-Team) + pulso de X. <strong>Confirmado: NO hay publicación de PCE esta semana (sale el 23 dic).</strong></p>
     <div class="kpi-grid">
       <div class="kpi-box" style="border-top-color:#1d4ed8;">
-        <div class="kpi-label">Resaca Fed (9 Dic)</div>
-        <div class="kpi-val">4,00–4,25% <span class="kpi-sub">12-0 (Warsh)</span></div>
+        <div class="kpi-label">Calendario Completo</div>
+        <div class="kpi-val">303 <span class="kpi-sub">eventos totales</span></div>
       </div>
       <div class="kpi-box" style="border-top-color:#dc2626;">
         <div class="kpi-label">Triplete Bancos (15h)</div>
@@ -143,14 +150,14 @@
       </div>
       <div class="kpi-box" style="border-top-color:#16a34a;">
         <div class="kpi-label">Evento Viernes 18</div>
-        <div class="kpi-val" style="color:#15803d;">Witching <span class="kpi-sub">+ BoJ ~04h</span></div>
+        <div class="kpi-val" style="color:#15803d;">Witching <span class="kpi-sub">+ BoJ 04:00h</span></div>
       </div>
     </div>
   </div>
 
   <div class="panel avoid-break">
     <h2 class="sec-title" style="margin-top:0;">1. Resaca de la Semana Pasada (7–11 Dic) y Nuevo Régimen de Mercado</h2>
-    <div class="grid-3" style="font-size:11.5px;">
+    <div class="grid-3" style="font-size:11.3px;">
       <div class="sub-box" style="border-top:3px solid #1d4ed8;">
         <div style="font-weight:800;color:#1d4ed8;margin-bottom:4px;">Fed Dura + Desaceleración</div>
         <div class="muted">La Fed (Kevin Warsh) subió +25 pb al <strong>4,00%–4,25%</strong> (12-0) con dot plot 2027 en <strong>4,6%</strong> (~2 alzas más; Polymarket da ~74% en enero). Pero las nóminas cayeron en <strong>-6.000</strong>, vivienda usada en 3,49M y la curva 2–5 años se invirtió brevemente.</div>
@@ -167,29 +174,29 @@
   </div>
 
   <div class="panel avoid-break" style="margin-bottom:0;">
-    <h3>Triplete de Bancos Centrales en ~15 Horas (Horarios de Madrid UTC+1)</h3>
+    <h3>Triplete de Bancos Centrales en ~15 Horas (Horarios exactos de Investing.com, Madrid UTC+1)</h3>
     <div class="grid-3">
       <div class="sub-box" style="border:2px solid #dc2626;background:#fef2f2;">
         <div class="cb-top"><span class="bold">🇬🇧 Banco de Inglaterra (BoE)</span><span class="cb-time" style="background:#dc2626;color:#fff;">Jue 17 • 13:00 Mad</span></div>
         <div><span class="cb-rate" style="color:#b91c1c;">4,25%</span> <span class="muted">Esp. (Ant: 4,00%)</span></div>
-        <div style="color:#b91c1c;font-size:11px;font-weight:700;margin-top:3px;">Máxima incertidumbre: solo 34/60 economistas esperan subida.</div>
+        <div style="color:#b91c1c;font-size:11px;font-weight:700;margin-top:3px;">Votos a favor de subir esp.: 6 (ant: 9). Consenso muy dividido.</div>
       </div>
       <div class="sub-box-primary">
         <div class="cb-top"><span class="bold">🇪🇺 Banco Central Europeo (BCE)</span><span class="cb-time" style="background:#1d4ed8;color:#fff;">Jue 17 • 14:15 Mad</span></div>
-        <div><span class="cb-rate" style="color:#1d4ed8;">2,75%</span> <span class="muted">Esp. (Ant: 2,50%)</span></div>
-        <div style="color:#1d4ed8;font-size:11px;font-weight:700;margin-top:3px;">73/73 esperan subida. Clave: rueda de prensa Lagarde (14:45 Mad).</div>
+        <div><span class="cb-rate" style="color:#1d4ed8;">2,75%</span> <span class="muted">Depósito (Ant: 2,50%)</span></div>
+        <div style="color:#1d4ed8;font-size:11px;font-weight:700;margin-top:3px;">Tipo principal: 2,90% (ant: 2,65%). Rueda de prensa: 14:45 Mad.</div>
       </div>
       <div class="sub-box" style="border:2px solid #d97706;background:#fffbeb;">
-        <div class="cb-top"><span class="bold">🇯🇵 Banco de Japón (BoJ)</span><span class="cb-time" style="background:#d97706;color:#fff;">Vie 18 • ~04:00 Mad</span></div>
+        <div class="cb-top"><span class="bold">🇯🇵 Banco de Japón (BoJ)</span><span class="cb-time" style="background:#d97706;color:#fff;">Vie 18 • 04:00 Mad</span></div>
         <div><span class="cb-rate" style="color:#b45309;">1,50%</span> <span class="muted">Esp. (Ant: 1,25%)</span></div>
-        <div style="color:#b45309;font-size:11px;font-weight:700;margin-top:3px;">70/70 esperan subida. Rueda de prensa Ueda (~07:30 Mad).</div>
+        <div style="color:#b45309;font-size:11px;font-weight:700;margin-top:3px;">Rueda de prensa: 07:30 Mad. Previo IPC suby. JP (00:30): 2,6% vs 2,2%.</div>
       </div>
     </div>
   </div>
 
-  <!-- ==================== PÁGINA 2: ANÁLISIS GEOPOLÍTICO ==================== -->
+  <!-- ==================== PÁGINA 2: GEOPOLÍTICA Y POSICIONES CFTC ==================== -->
   <div class="page-break"></div>
-  <h2 class="sec-title">2. Análisis Geopolítico: Ruido Político vs. Catalizadores Reales</h2>
+  <h2 class="sec-title">2. Análisis Geopolítico y Posicionamiento de Grandes Fondos (CFTC)</h2>
   <div class="grid-2" style="margin-bottom:13px;">
     <div class="card avoid-break">
       <div class="card-head">
@@ -211,7 +218,7 @@
       <div class="card-cat"><strong>Ruido:</strong> El crudo cayó ~6% el vie 11 por voto Cámara EE. UU. (213–208, <em>resolución NO vinculante</em>) + relevo de Netanyahu por Eisenkot.<br><strong>Realidad:</strong> Bloqueo naval (&gt;35.000 M\$), ataques en Ormuz y defensa aérea en Fuyaira siguen activos.</div>
       <div class="card-scenarios">
         <div class="scen-bull"><span class="bull">▲ Riesgo alcista táctico:</span> <span class="scen-text">Rebote rápido en Brent/WTI si hay incidente en Ormuz/Fuyaira.</span></div>
-        <div class="scen-bear"><span class="bear">▼ Techo estructural 2027:</span> <span class="scen-text">Superávit de 2,5–2,8 mb/d (AIE / Morgan Stanley ve Brent hacia 75 $).</span></div>
+        <div class="scen-bear"><span class="bear">▼ Techo estructural 2027:</span> <span class="scen-text">Superávit de 2,5–2,8 mb/d (AIE / Morgan Stanley ve Brent hacia 75 \$).</span></div>
       </div>
     </div>
 
@@ -223,7 +230,7 @@
       <div class="card-cat"><strong>Hechos:</strong> Dimitió el PM de Bélgica (deuda 113,4%, bono 4%), Francia OAT 10Y en <strong>4,48%</strong> (prima 131 pb) y la cumbre del presupuesto UE se aplazó a fin de enero. Paralelamente, firma <strong>India–UE el mié 16</strong>.</div>
       <div class="card-scenarios">
         <div class="scen-bull"><span class="bull">▲ Ganadores:</span> <span class="scen-text">India (arancel US 17% vs 25%, acuerdo UE y CEPA Canadá) y exportadores industriales.</span></div>
-        <div class="scen-bear"><span class="bear">▼ Perdedores:</span> <span class="scen-text">EUR (~1,08) y bonos periféricos/core europeos por debilidad fiscal.</span></div>
+        <div class="scen-bear"><span class="bear">▼ Perdedores:</span> <span class="scen-text">EUR (~1,08) y bonos europeos por debilidad fiscal.</span></div>
       </div>
     </div>
 
@@ -240,6 +247,158 @@
     </div>
   </div>
 
+  <div class="panel avoid-break" style="margin-bottom:0;">
+    <h3>Posicionamiento Neto Especulativo CFTC (Datos Investing.com — Actualización Vie 21:30 Mad)</h3>
+    <p class="muted" style="margin:0 0 8px 0;font-size:11px;">Contratos en miles. Atentos a posiciones muy cargadas: <strong>Gas Natural (-254,5K)</strong>, <strong>CAD (-105,0K)</strong>, <strong>AUD (-95,8K)</strong>, <strong>EUR (-82,5K)</strong> y <strong>Oro (+160,3K)</strong>.</p>
+    <div class="grid-2" style="gap:16px;">
+      <div>
+        <div class="cftc-row">
+          <div class="cftc-label">Oro (Gold)</div>
+          <div class="cftc-track">
+            <div class="cftc-zero"></div>
+            <div class="cftc-bar" style="width:30.83%;margin-left:50%;background:#16a34a;"></div>
+          </div>
+          <div class="cftc-val" style="color:#16a34a">+160.3K</div>
+        </div>
+        
+
+        <div class="cftc-row">
+          <div class="cftc-label">Soja (Soybeans)</div>
+          <div class="cftc-track">
+            <div class="cftc-zero"></div>
+            <div class="cftc-bar" style="width:29.62%;margin-left:50%;background:#16a34a;"></div>
+          </div>
+          <div class="cftc-val" style="color:#16a34a">+154.0K</div>
+        </div>
+        
+
+        <div class="cftc-row">
+          <div class="cftc-label">Petróleo (Crude)</div>
+          <div class="cftc-track">
+            <div class="cftc-zero"></div>
+            <div class="cftc-bar" style="width:8.06%;margin-left:50%;background:#16a34a;"></div>
+          </div>
+          <div class="cftc-val" style="color:#16a34a">+41.9K</div>
+        </div>
+        
+
+        <div class="cftc-row">
+          <div class="cftc-label">JPY (Yen)</div>
+          <div class="cftc-track">
+            <div class="cftc-zero"></div>
+            <div class="cftc-bar" style="width:7.81%;margin-left:50%;background:#16a34a;"></div>
+          </div>
+          <div class="cftc-val" style="color:#16a34a">+40.6K</div>
+        </div>
+        
+
+        <div class="cftc-row">
+          <div class="cftc-label">Nasdaq 100</div>
+          <div class="cftc-track">
+            <div class="cftc-zero"></div>
+            <div class="cftc-bar" style="width:5.37%;margin-left:50%;background:#16a34a;"></div>
+          </div>
+          <div class="cftc-val" style="color:#16a34a">+27.9K</div>
+        </div>
+        
+
+        <div class="cftc-row">
+          <div class="cftc-label">Cobre (Copper)</div>
+          <div class="cftc-track">
+            <div class="cftc-zero"></div>
+            <div class="cftc-bar" style="width:2.27%;margin-left:50%;background:#16a34a;"></div>
+          </div>
+          <div class="cftc-val" style="color:#16a34a">+11.8K</div>
+        </div>
+        
+
+        <div class="cftc-row">
+          <div class="cftc-label">GBP (Libra)</div>
+          <div class="cftc-track">
+            <div class="cftc-zero"></div>
+            <div class="cftc-bar" style="width:2.06%;margin-left:47.94%;background:#dc2626;"></div>
+          </div>
+          <div class="cftc-val" style="color:#dc2626">-10.7K</div>
+        </div>
+        
+
+        <div class="cftc-row">
+          <div class="cftc-label">CHF (Franco)</div>
+          <div class="cftc-track">
+            <div class="cftc-zero"></div>
+            <div class="cftc-bar" style="width:3.94%;margin-left:46.06%;background:#dc2626;"></div>
+          </div>
+          <div class="cftc-val" style="color:#dc2626">-20.5K</div>
+        </div>
+        
+
+        <div class="cftc-row">
+          <div class="cftc-label">NZD (N. Zelanda)</div>
+          <div class="cftc-track">
+            <div class="cftc-zero"></div>
+            <div class="cftc-bar" style="width:10.02%;margin-left:39.98%;background:#dc2626;"></div>
+          </div>
+          <div class="cftc-val" style="color:#dc2626">-52.1K</div>
+        </div>
+        
+
+        <div class="cftc-row">
+          <div class="cftc-label">S&amp;P 500</div>
+          <div class="cftc-track">
+            <div class="cftc-zero"></div>
+            <div class="cftc-bar" style="width:13.17%;margin-left:36.83%;background:#dc2626;"></div>
+          </div>
+          <div class="cftc-val" style="color:#dc2626">-68.5K</div>
+        </div>
+        
+
+        <div class="cftc-row">
+          <div class="cftc-label">EUR (Euro)</div>
+          <div class="cftc-track">
+            <div class="cftc-zero"></div>
+            <div class="cftc-bar" style="width:15.87%;margin-left:34.13%;background:#dc2626;"></div>
+          </div>
+          <div class="cftc-val" style="color:#dc2626">-82.5K</div>
+        </div>
+        
+
+        <div class="cftc-row">
+          <div class="cftc-label">AUD (Australia)</div>
+          <div class="cftc-track">
+            <div class="cftc-zero"></div>
+            <div class="cftc-bar" style="width:18.42%;margin-left:31.58%;background:#dc2626;"></div>
+          </div>
+          <div class="cftc-val" style="color:#dc2626">-95.8K</div>
+        </div>
+        
+
+        <div class="cftc-row">
+          <div class="cftc-label">CAD (Canadá)</div>
+          <div class="cftc-track">
+            <div class="cftc-zero"></div>
+            <div class="cftc-bar" style="width:20.19%;margin-left:29.81%;background:#dc2626;"></div>
+          </div>
+          <div class="cftc-val" style="color:#dc2626">-105.0K</div>
+        </div>
+        
+
+        <div class="cftc-row">
+          <div class="cftc-label">Gas Natural</div>
+          <div class="cftc-track">
+            <div class="cftc-zero"></div>
+            <div class="cftc-bar" style="width:48.94%;margin-left:1.06%;background:#dc2626;"></div>
+          </div>
+          <div class="cftc-val" style="color:#dc2626">-254.5K</div>
+        </div>
+        </div>
+      <div style="display:flex;flex-direction:column;justify-content:center;gap:8px;font-size:11.2px;">
+        <div class="sub-box"><strong style="color:#15803d;">Más comprados (Largos):</strong> Oro (+160,3K), Soja (+154,0K), Petróleo (+41,9K), Yen (+40,6K) y Nasdaq 100 (+27,9K).</div>
+        <div class="sub-box"><strong style="color:#b91c1c;">Más vendidos (Cortos):</strong> Gas Natural (-254,5K), CAD (-105,0K), AUD (-95,8K), EUR (-82,5K) y S&amp;P 500 (-68,5K).</div>
+        <div class="sub-box"><strong style="color:#1d4ed8;">Lectura clave:</strong> El CAD y el AUD tienen muchas apuestas en contra; si los datos de esta semana sorprenden al alza, pueden rebotar rápido por cierre de cortos.</div>
+      </div>
+    </div>
+  </div>
+
   <!-- ==================== PÁGINA 3: DIVISAS (FX) ==================== -->
   <div class="page-break"></div>
   <h2 class="sec-title">3. Divisas (FX) — Qué las hace subir o bajar esta semana</h2>
@@ -250,9 +409,9 @@
             <div class="card-title">🇺🇸 USD (Dólar Estadounidense)</div>
             <div class="card-bias" style="color:#1d4ed8;background:#eff6ff;border:1px solid #bfdbfe;">Fuerte / Con soporte</div>
           </div>
-          <div class="card-cat"><strong>Catalizadores:</strong> Resaca Fed (4,00-4,25%, dot plot 4,6%, ~74% subida enero), IPP (mar 15 14:30), Ventas minoristas (mié 16 14:30) y PMIs (mié 16 15:45).</div>
+          <div class="card-cat"><strong>Catalizadores:</strong> Resaca Fed (4,00-4,25%, dot plot 4,6%, ~74% subida enero), IPP (mar 15 14:30), Ventas minoristas (mié 16 14:30), Philly Fed (jue 14:30) y U. Michigan (vie 16:00).</div>
           <div class="card-scenarios">
-            <div class="scen-bull"><span class="bull">▲ Qué lo haría SUBIR (Alcista):</span> <span class="scen-text">IPP subyacente &gt;0,2% m/m, ventas minoristas estables o PMIs &gt;54 (elevan apuestas de subida Fed en enero), o miedo en bolsas.</span></div>
+            <div class="scen-bull"><span class="bull">▲ Qué lo haría SUBIR (Alcista):</span> <span class="scen-text">IPP subyacente &gt;0,2% m/m, ventas minoristas estables, Philly Fed &gt;11,8 o inflación Michigan &gt;3,5% (refuerzan subida Fed en enero).</span></div>
             <div class="scen-bear"><span class="bear">▼ Qué lo haría BAJAR (Lo contrario):</span> <span class="scen-text">Ventas minoristas cayendo con fuerza (≤ -0,3% m/m) que disparen el temor a recesión, o giro muy duro simultáneo de BCE, BoE y BoJ.</span></div>
           </div>
         </div>
@@ -263,10 +422,10 @@
             <div class="card-title">🇪🇺 EUR (Euro) — Cierre ~1,078</div>
             <div class="card-bias" style="color:#b45309;background:#fffbeb;border:1px solid #fde68a;">Presionado a la baja</div>
           </div>
-          <div class="card-cat"><strong>Catalizadores:</strong> Subida BCE a 2,75% (jue 17 14:15, 73/73), Lagarde (14:45), ZEW (mar 15 11:00), PMIs (mié 16), crisis Bélgica y OAT Francia (4,48%).</div>
+          <div class="card-cat"><strong>Catalizadores:</strong> ZEW (mar 15 11:00), PMIs (mié 16), IPC Zona Euro (jue 11:00, 3,7% a/a / -0,6% m/m), BCE a 2,75% (jue 14:15) + Lagarde (14:45), crisis Bélgica y OAT Francia (4,48%).</div>
           <div class="card-scenarios">
-            <div class="scen-bull"><span class="bull">▲ Qué lo haría SUBIR (Alcista):</span> <span class="scen-text">Que Lagarde mantenga la puerta abierta a más subidas en 2027 apoyada en PMIs sólidos (Alemania 54,8) e IPC España (4,1%).</span></div>
-            <div class="scen-bear"><span class="bear">▼ Qué lo haría BAJAR (Lo contrario):</span> <span class="scen-text">Subida &#x27;dovish&#x27; (subir a 2,75% y anunciar pausa por debilidad del ZEW/industria) o contagio de deuda europea (Bélgica/Francia).</span></div>
+            <div class="scen-bull"><span class="bull">▲ Qué lo haría SUBIR (Alcista):</span> <span class="scen-text">IPC Zona Euro firme (≥3,7%) + Lagarde manteniendo abierta la puerta a más subidas en 2027 apoyada en PMIs sólidos (Alemania 54,8).</span></div>
+            <div class="scen-bear"><span class="bear">▼ Qué lo haría BAJAR (Lo contrario):</span> <span class="scen-text">Subida &#x27;dovish&#x27; (subir a 2,75% y anunciar pausa por debilidad del ZEW/industria) o contagio de deuda europea (Bélgica/Francia). CFTC: -82,5K cortos.</span></div>
           </div>
         </div>
         
@@ -276,9 +435,9 @@
             <div class="card-title">🇬🇧 GBP (Libra Esterlina)</div>
             <div class="card-bias" style="color:#b91c1c;background:#fef2f2;border:1px solid #fecaca;">Máxima volatilidad</div>
           </div>
-          <div class="card-cat"><strong>Catalizadores:</strong> Salarios/paro UK (mar 15 08:00), IPC UK (mié 16 08:00, esp. 3,7%) y Decisión BoE (jue 17 13:00, solo 34/60 esperan subida a 4,25%).</div>
+          <div class="card-cat"><strong>Catalizadores:</strong> Salarios/paro UK (mar 15 08:00), IPC UK (mié 16 08:00, esp. 3,7%), Decisión BoE (jue 17 13:00, esp. 4,25%, votos 6-0-0) y Ventas minoristas UK (vie 08:00).</div>
           <div class="card-scenarios">
-            <div class="scen-bull"><span class="bull">▲ Qué lo haría SUBIR (Alcista):</span> <span class="scen-text">Salarios &gt;3,4%, IPC ≥3,7%-3,8% y confirmación de subida del BoE a 4,25% (el ~43% del mercado no lo tiene descontado).</span></div>
+            <div class="scen-bull"><span class="bull">▲ Qué lo haría SUBIR (Alcista):</span> <span class="scen-text">Salarios &gt;3,4%, IPC ≥3,7%-3,8% y confirmación de subida del BoE a 4,25% (solo 34/60 economistas la esperan; ~43% del mercado no la descuenta).</span></div>
             <div class="scen-bear"><span class="bear">▼ Qué lo haría BAJAR (Lo contrario):</span> <span class="scen-text">Datos flojos de empleo/IPC previos y pausa inesperada del BoE en 4,00%, lo que provocaría una caída rápida frente a USD y EUR.</span></div>
           </div>
         </div>
@@ -289,9 +448,9 @@
             <div class="card-title">🇯🇵 JPY (Yen Japonés) — Cierre ~161,38</div>
             <div class="card-bias" style="color:#b45309;background:#fffbeb;border:1px solid #fde68a;">Riesgo de giro brusco</div>
           </div>
-          <div class="card-cat"><strong>Catalizadores:</strong> Balanza comercial JP (mié 16 00:50), Decisión BoJ (vie 18 ~04:00, 70/70 esperan 1,50%) y rueda de prensa de Ueda (~07:30).</div>
+          <div class="card-cat"><strong>Catalizadores:</strong> Tankan 4T (lun 00:50, 26 vs 24), Balanza comercial (mié 00:50), IPC Nacional JP (vie 00:30, suby. 2,6% vs 2,2%), BoJ (vie 04:00, 1,50%) y Ueda (07:30).</div>
           <div class="card-scenarios">
-            <div class="scen-bull"><span class="bull">▲ Qué lo haría SUBIR (Alcista):</span> <span class="scen-text">Que Ueda señale más subidas hacia 1,75%+ por precios mayoristas (+7,7%), o caídas fuertes en bolsa que obliguen a cerrar carry trade.</span></div>
+            <div class="scen-bull"><span class="bull">▲ Qué lo haría SUBIR (Alcista):</span> <span class="scen-text">IPC subyacente ≥2,6% + Ueda señalando más subidas hacia 1,75%+, o caídas fuertes en bolsa que obliguen a cerrar carry trade (CFTC: +40,6K largos).</span></div>
             <div class="scen-bear"><span class="bear">▼ Qué lo haría BAJAR (Lo contrario):</span> <span class="scen-text">Mensaje prudente de &#x27;subir a 1,50% y esperar&#x27;, o calma en Wall Street que permita seguir vendiendo yenes.</span></div>
           </div>
         </div>
@@ -300,31 +459,31 @@
         <div class="card avoid-break">
           <div class="card-head">
             <div class="card-title">🇨🇦 CAD (Dólar Canadiense) — Cierre ~1,414</div>
-            <div class="card-bias" style="color:#475569;background:#f1f5f9;border:1px solid #cbd5e1;">Dependiente de IPC y crudo</div>
+            <div class="card-bias" style="color:#475569;background:#f1f5f9;border:1px solid #cbd5e1;">Muy corto en CFTC (-105K)</div>
           </div>
-          <div class="card-cat"><strong>Catalizadores:</strong> IPC Canadá (lun 14 14:30, esp. -0,4% m/m), comparecencia Macklem (mié 16 00:25), fricciones acero con EE. UU. y petróleo.</div>
+          <div class="card-cat"><strong>Catalizadores:</strong> IPC Canadá (lun 14:30, esp. -0,4% m/m), Macklem (mié 00:25), Ventas minoristas CA (vie 14:30, -1,2% m/m esp.), petróleo y CFTC CAD (-105,0K).</div>
           <div class="card-scenarios">
-            <div class="scen-bull"><span class="bull">▲ Qué lo haría SUBIR (Alcista):</span> <span class="scen-text">IPC canadiense por encima del -0,4% m/m esperado (validando la subida del BoC al 2,75%) junto a un rebote técnico del crudo.</span></div>
-            <div class="scen-bear"><span class="bear">▼ Qué lo haría BAJAR (Lo contrario):</span> <span class="scen-text">IPC en -0,4% m/m o inferior (señal de enfriamiento) o nueva caída del petróleo y datos fuertes en EE. UU.</span></div>
+            <div class="scen-bull"><span class="bull">▲ Qué lo haría SUBIR (Alcista):</span> <span class="scen-text">IPC canadiense por encima del -0,4% m/m esperado (validando la subida del BoC al 2,75%) junto a un rebote del crudo (riesgo de cierre de cortos).</span></div>
+            <div class="scen-bear"><span class="bear">▼ Qué lo haría BAJAR (Lo contrario):</span> <span class="scen-text">IPC en -0,4% m/m o inferior, ventas minoristas débiles (-1,2%) o nueva caída del petróleo.</span></div>
           </div>
         </div>
         
 
         <div class="card avoid-break">
           <div class="card-head">
-            <div class="card-title">🇨🇳 CNH (Yuan Chino)</div>
-            <div class="card-bias" style="color:#475569;background:#f1f5f9;border:1px solid #cbd5e1;">Pendiente de Miami y crédito</div>
+            <div class="card-title">🇦🇺🇳🇿🇨🇳 AUD, NZD y CNH</div>
+            <div class="card-bias" style="color:#475569;background:#f1f5f9;border:1px solid #cbd5e1;">Empleo AU / PIB NZ / Miami</div>
           </div>
-          <div class="card-cat"><strong>Catalizadores:</strong> Préstamos nov. (lun 14 13:00), Prod. Ind./Desempleo (mar 15 03:00), Cena Trump-Xi (madrugada mié 16) y bono chino 10Y en ~1,53%.</div>
+          <div class="card-cat"><strong>Catalizadores:</strong> CN Préstamos/M2 (lun 13:00) y Prod. Ind. (mar 03:00); Cena Trump-Xi (madrugada mié 16); NZ PIB 3T (mié 22:45, 0,5% esp.); AU Empleo (jue 01:30, +20,5K esp.).</div>
           <div class="card-scenarios">
-            <div class="scen-bull"><span class="bull">▲ Qué lo haría SUBIR (Alcista):</span> <span class="scen-text">Señal constructiva de Pekín en Miami sobre la prórroga de la tregua del 10/01/2027 o datos de industria/crédito por encima de lo esperado.</span></div>
-            <div class="scen-bear"><span class="bear">▼ Qué lo haría BAJAR (Lo contrario):</span> <span class="scen-text">Silencio o frialdad tras la cena Trump-Xi y datos débiles de crédito/inversión (-8,3% esp.) ampliando brecha con EE. UU.</span></div>
+            <div class="scen-bull"><span class="bull">▲ Qué lo haría SUBIR (Alcista):</span> <span class="scen-text">Señal constructiva en Miami sobre la tregua del 10/01/2027, empleo australiano ≥+20,5K (AUD tiene -95,8K cortos) o PIB NZ ≥0,5%.</span></div>
+            <div class="scen-bear"><span class="bear">▼ Qué lo haría BAJAR (Lo contrario):</span> <span class="scen-text">Silencio o frialdad tras la cena Trump-Xi, inversión china débil (-8,3% esp.) o empleo australiano negativo.</span></div>
           </div>
         </div>
         
   </div>
 
-  <!-- ==================== PÁGINA 4: RENTA VARIABLE, ORO/MATERIAS PRIMAS Y BONOS ==================== -->
+  <!-- ==================== PÁGINA 4-5: RENTA VARIABLE, MATERIAS PRIMAS Y BONOS ==================== -->
   <div class="page-break"></div>
   <h2 class="sec-title">4. Renta Variable (Bolsas) y Bonos (Deuda Pública)</h2>
   <div class="grid-2" style="margin-bottom:14px;">
@@ -334,7 +493,7 @@
             <div class="card-title">🇺🇸 Bolsa EE. UU. (S&amp;P 500 / Nasdaq-100)</div>
             <div class="card-bias" style="color:#b91c1c;background:#fef2f2;border:1px solid #fecaca;">Frágil tras -3,03% / VIX +26%</div>
           </div>
-          <div class="card-cat"><strong>Catalizadores:</strong> Oracle (lun 14 &gt;22:00), Micron (jue 17 &gt;22:00), IPP (mar 15), Ventas minoristas (mié 16) y Quadruple Witching (vie 18).</div>
+          <div class="card-cat"><strong>Catalizadores:</strong> Oracle (lun 14 &gt;22:00), Micron (jue 17 &gt;22:00), IPP (mar 15), Ventas minoristas (mié 16), Philly Fed (jue), U. Michigan (vie) y Quadruple Witching (vie 18).</div>
           <div class="card-scenarios">
             <div class="scen-bull"><span class="bull">▲ Qué lo haría SUBIR (Alcista):</span> <span class="scen-text">Guías sólidas de Oracle/Micron que calmen dudas sobre IA (tras pausa Nscale y 10-Q Nvidia) + IPP contenido y ventas sin colapso.</span></div>
             <div class="scen-bear"><span class="bear">▼ Qué lo haría BAJAR (Lo contrario):</span> <span class="scen-text">Decepción en Oracle/Micron, IPP caliente + ventas débiles (estanflación) o desarme violento de carry trade tras el BoJ el viernes.</span></div>
@@ -347,9 +506,9 @@
             <div class="card-title">🇪🇺🇬🇧 Bolsa Europea y Reino Unido</div>
             <div class="card-bias" style="color:#b45309;background:#fffbeb;border:1px solid #fde68a;">Pendiente de BCE, BoE e India</div>
           </div>
-          <div class="card-cat"><strong>Catalizadores:</strong> ZEW/Ind. (mar 15), PMIs (mié 16), Firma India-UE (mié 16), BoE/BCE (jue 17), aranceles UK a EVs chinos y deuda Bélgica/Francia.</div>
+          <div class="card-cat"><strong>Catalizadores:</strong> ZEW/Ind. (mar 15), PMIs (mié 16), Firma India-UE (mié 16), Ifo DE (jue 10:00), IPC EZ (jue 11:00), BoE/BCE (jue 17) y deuda Bélgica/Francia.</div>
           <div class="card-scenarios">
-            <div class="scen-bull"><span class="bull">▲ Qué lo haría SUBIR (Alcista):</span> <span class="scen-text">PMIs &gt;52, avance del acuerdo comercial India-UE y un BCE que tras subir a 2,75% muestre tono prudente para 2027.</span></div>
+            <div class="scen-bull"><span class="bull">▲ Qué lo haría SUBIR (Alcista):</span> <span class="scen-text">PMIs &gt;52, Ifo &gt;90,7, avance del acuerdo comercial India-UE y un BCE que tras subir a 2,75% muestre tono prudente para 2027.</span></div>
             <div class="scen-bear"><span class="bear">▼ Qué lo haría BAJAR (Lo contrario):</span> <span class="scen-text">Sorpresa dura de Lagarde, subida del BoE a 4,25% con tono restrictivo o repunte de primas de riesgo en bonos europeos.</span></div>
           </div>
         </div>
@@ -360,7 +519,7 @@
             <div class="card-title">🇯🇵🇨🇳🇮🇳 Bolsa Asia (Nikkei / China / India)</div>
             <div class="card-bias" style="color:#15803d;background:#f0fdf4;border:1px solid #bbf7d0;">India ganadora; Japón/China mixtas</div>
           </div>
-          <div class="card-cat"><strong>Catalizadores:</strong> BoJ (vie 18 ~04:00), Cena Trump-Xi (madrugada mié 16), acuerdos EE. UU.-India (17% vs 25%) e India-UE (16/12) y paquete China 2027.</div>
+          <div class="card-cat"><strong>Catalizadores:</strong> Tankan 4T (lun 00:50, 26 vs 24), IPC Nacional JP (vie 00:30), BoJ (vie 04:00), Cena Trump-Xi (madrugada mié 16), acuerdos India-UE/EE. UU.</div>
           <div class="card-scenarios">
             <div class="scen-bull"><span class="bull">▲ Qué lo haría SUBIR (Alcista):</span> <span class="scen-text">India atrae flujos por acuerdos globales; China sube si hay tregua arancelaria; Nikkei respira si el BoJ no dispara al Yen.</span></div>
             <div class="scen-bear"><span class="bear">▼ Qué lo haría BAJAR (Lo contrario):</span> <span class="scen-text">Un BoJ agresivo que hunda al USD/JPY (golpea a exportadoras japonesas) o ausencia de señales de Pekín en Miami.</span></div>
@@ -373,10 +532,10 @@
             <div class="card-title">🇺🇸 Bonos EE. UU. (Curva 2–5 años invertida)</div>
             <div class="card-bias" style="color:#1d4ed8;background:#eff6ff;border:1px solid #bfdbfe;">Tensión Fed vs. enfriamiento</div>
           </div>
-          <div class="card-cat"><strong>Catalizadores:</strong> IPP (mar 15 14:30), Ventas minoristas (mié 16 14:30) y probabilidad ~74% en Polymarket de otra subida Fed en enero.</div>
+          <div class="card-cat"><strong>Catalizadores:</strong> Subastas T-Bill 3M/6M (lun 17:30) y 4W/8W (jue 17:30), Flujos TIC (mar 22:00), IPP (mar 14:30), Ventas minoristas (mié 14:30) y Philly Fed (jue 14:30).</div>
           <div class="card-scenarios">
             <div class="scen-bull"><span class="bull">▲ Qué lo haría SUBIR (Alcista):</span> <span class="scen-text">(Baja su interés / Sube su precio) Si las ventas minoristas confirman enfriamiento del consumo tras nóminas (-6.000) y vivienda (3,49M).</span></div>
-            <div class="scen-bear"><span class="bear">▼ Qué lo haría BAJAR (Lo contrario):</span> <span class="scen-text">(Sube su interés / Baja su precio) Si IPP y PMIs salen calientes y validan el dot plot de la Fed al 4,6% en 2027.</span></div>
+            <div class="scen-bear"><span class="bear">▼ Qué lo haría BAJAR (Lo contrario):</span> <span class="scen-text">(Sube su interés / Baja su precio) Si IPP, Philly Fed y PMIs salen calientes y validan el dot plot de la Fed al 4,6% en 2027.</span></div>
           </div>
         </div>
         
@@ -390,7 +549,7 @@
             <div class="card-title">🛢️ Petróleo (Brent / WTI) — Cayó ~6% el vie 11</div>
             <div class="card-bias" style="color:#b45309;background:#fffbeb;border:1px solid #fde68a;">Choque físico vs. exceso 2027</div>
           </div>
-          <div class="card-cat"><strong>Catalizadores:</strong> OPEP (lun 14 11:00), API (mar 15 22:30), AIE (mié 16 16:30), Ormuz/Fuyaira, voto no vinculante EE. UU. y superávit 2027 (AIE 2,5 mb/d).</div>
+          <div class="card-cat"><strong>Catalizadores:</strong> OPEP (lun 14 11:00), API (mar 15 22:30), AIE (mié 16 16:30, ant. +2,360M), Baker Hughes (vie 19:00), Ormuz/Fuyaira y superávit 2027 (AIE 2,5 mb/d).</div>
           <div class="card-scenarios">
             <div class="scen-bull"><span class="bull">▲ Qué lo haría SUBIR (Alcista):</span> <span class="scen-text">Rebote técnico si persisten ataques en Ormuz/Fuyaira y caen los inventarios en EE. UU., ya que el voto de la Cámara no frena el bloqueo.</span></div>
             <div class="scen-bear"><span class="bear">▼ Qué lo haría BAJAR (Lo contrario):</span> <span class="scen-text">Aumento de inventarios AIE/API, informe OPEP débil o presión estructural hacia 75 USD (Morgan Stanley) por exceso de oferta en 2027.</span></div>
@@ -400,10 +559,10 @@
 
         <div class="card avoid-break">
           <div class="card-head">
-            <div class="card-title">🥇 Oro (Valor Refugio)</div>
+            <div class="card-title">🥇 Oro (CFTC: +160,3K largos)</div>
             <div class="card-bias" style="color:#1d4ed8;background:#eff6ff;border:1px solid #bfdbfe;">Tensión tipos vs. miedo</div>
           </div>
-          <div class="card-cat"><strong>Catalizadores:</strong> IPP EE. UU. (mar 15), Ventas minoristas (mié 16), triplete BoE/BCE/BoJ (jue-vie) y vencimiento de opciones (vie 18).</div>
+          <div class="card-cat"><strong>Catalizadores:</strong> IPP EE. UU. (mar 15), Ventas minoristas (mié 16), triplete BoE/BCE/BoJ (jue-vie), U. Michigan (vie 16:00) y vencimiento de opciones (vie 18).</div>
           <div class="card-scenarios">
             <div class="scen-bull"><span class="bull">▲ Qué lo haría SUBIR (Alcista):</span> <span class="scen-text">Ventas minoristas débiles (miedo a estanflación/recesión), caídas en bolsa (VIX +26%) o escalada militar en Ormuz/Ucrania.</span></div>
             <div class="scen-bear"><span class="bear">▼ Qué lo haría BAJAR (Lo contrario):</span> <span class="scen-text">IPP caliente y bancos centrales muy duros que disparen los intereses reales de los bonos y fortalezcan al dólar.</span></div>
@@ -413,10 +572,10 @@
 
         <div class="card avoid-break">
           <div class="card-head">
-            <div class="card-title">🪙 Cobre y Metales Industriales</div>
-            <div class="card-bias" style="color:#475569;background:#f1f5f9;border:1px solid #cbd5e1;">Barómetro de China</div>
+            <div class="card-title">🪙 Cobre, Plata y Agrícolas</div>
+            <div class="card-bias" style="color:#475569;background:#f1f5f9;border:1px solid #cbd5e1;">Barómetro de China y CFTC</div>
           </div>
-          <div class="card-cat"><strong>Catalizadores:</strong> Préstamos China (lun 14 13:00), Prod. Ind. China (mar 15 03:00, 4,9% esp.), PMIs globales (mié 16) y cena Trump-Xi (tierras raras).</div>
+          <div class="card-cat"><strong>Catalizadores:</strong> Préstamos/M2 China (lun 13:00), Prod. Ind. China (mar 03:00, 4,9% esp.), PMIs globales (mié 16), cena Trump-Xi y CFTC (Gas Nat. -254,5K / Soja +154,0K).</div>
           <div class="card-scenarios">
             <div class="scen-bull"><span class="bull">▲ Qué lo haría SUBIR (Alcista):</span> <span class="scen-text">Industria china &gt;4,9%, PMIs manufactureros fuertes (Alemania 54,8 / US 54,0) y distensión arancelaria en Miami.</span></div>
             <div class="scen-bear"><span class="bear">▼ Qué lo haría BAJAR (Lo contrario):</span> <span class="scen-text">Decepción en crédito/inversión fija china (-8,3% esp.) o ruptura en las conversaciones EE. UU.–China.</span></div>
@@ -429,24 +588,24 @@
             <div class="card-title">🇪🇺🇬🇧🇯🇵 Bonos Europa, UK y Japón</div>
             <div class="card-bias" style="color:#b91c1c;background:#fef2f2;border:1px solid #fecaca;">Presión fiscal y bancos centrales</div>
           </div>
-          <div class="card-cat"><strong>Catalizadores:</strong> Francia OAT 4,48% (131 pb), Bélgica 10Y 4% (deuda 113,4%), BoE (jue 13:00), BCE (jue 14:15) y BoJ (vie ~04:00).</div>
+          <div class="card-cat"><strong>Catalizadores:</strong> Subastas España 3/5/10A (jue 10:40, 10A ant. 3,802%), Francia OAT 4,48% (131 pb), Bélgica 10Y 4%, BoE (jue 13:00), BCE (jue 14:15) y BoJ (vie 04:00).</div>
           <div class="card-scenarios">
-            <div class="scen-bull"><span class="bull">▲ Qué lo haría SUBIR (Alcista):</span> <span class="scen-text">Pausa del BoE en 4,00% (rally en Gilts) o tono suave de Lagarde/Ueda tras subir tipos.</span></div>
-            <div class="scen-bear"><span class="bear">▼ Qué lo haría BAJAR (Lo contrario):</span> <span class="scen-text">BoE sube a 4,25%, Ueda señala tipos &gt;1,50% en 2027 o se agrava la incertidumbre fiscal en Bélgica/Francia.</span></div>
+            <div class="scen-bull"><span class="bull">▲ Qué lo haría SUBIR (Alcista):</span> <span class="scen-text">Pausa del BoE en 4,00% (rally en Gilts), buena demanda en subastas de España o tono suave de Lagarde/Ueda tras subir tipos.</span></div>
+            <div class="scen-bear"><span class="bear">▼ Qué lo haría BAJAR (Lo contrario):</span> <span class="scen-text">BoE sube a 4,25%, Ueda señala tipos &gt;1,50% tras IPC subyacente 2,6% o se agrava la incertidumbre fiscal en Bélgica/Francia.</span></div>
           </div>
         </div>
         
   </div>
 
-  <!-- ==================== PÁGINAS 5-7: CALENDARIO ESTRUCTURADO POR TIPO DE NOTICIA ==================== -->
+  <!-- ==================== CALENDARIO COMPLETO POR TIPO DE NOTICIA (303 EVENTOS) ==================== -->
   <div class="page-break"></div>
-  <h2 class="sec-title">6. Calendario por Tipo de Noticia (Hora de Madrid UTC+1)</h2>
-  <p style="margin:0 0 10px 0;font-size:11.5px;color:#475569;"><strong>Nota de transparencia:</strong> Lun 14 – Mié 16 extraídos de Investing.com (79 eventos clave + 122 menores). Jue 17 – Vie 18 verificados vía consenso oficial/Reuters tras bloqueo anti-bot de Cloudflare en Investing.com.</p>
+  <h2 class="sec-title">6. Calendario Completo Investing.com por Tipo de Noticia (303 eventos — Hora Madrid UTC+1)</h2>
+  <p style="margin:0 0 10px 0;font-size:11px;color:#475569;">Incluye la totalidad de eventos de lunes 14 a sábado 19 de diciembre de 2026 de Investing.com organizados en <strong>8 categorías temáticas</strong> (en rojo suave se resaltan los eventos de máxima relevancia ★★★).</p>
   
         <div class="cat-block">
           <div class="cat-header">
             <span>1. Bancos Centrales, Tipos de Interés y Discursos</span>
-            <span class="cat-count">15 eventos</span>
+            <span class="cat-count">33 eventos</span>
           </div>
           <table>
             <thead>
@@ -461,6 +620,16 @@
             </thead>
             <tbody>
               
+        <tr>
+          <td class="mono nowrap">Lun 14 09:00</td>
+          <td class="bold">CH</td>
+          <td class="nowrap"><span style="color:#d97706;font-weight:600;">★★☆</span></td>
+          <td style="font-weight:500;">Confianza del consumidor de la SECO (Nov)</td>
+          <td class="mono right">-40</td>
+          <td class="mono right muted">-43</td>
+        </tr>
+        
+
         <tr>
           <td class="mono nowrap">Lun 14 23:30</td>
           <td class="bold">AU</td>
@@ -488,16 +657,6 @@
           <td style="font-weight:500;">Comparecencia de Bowman, miembro del FOMC</td>
           <td class="mono right">-</td>
           <td class="mono right muted">-</td>
-        </tr>
-        
-
-        <tr>
-          <td class="mono nowrap">Mar 15 14:00</td>
-          <td class="bold">ZA</td>
-          <td class="nowrap"><span style="color:#d97706;font-weight:600;">★★☆</span></td>
-          <td style="font-weight:500;">Decisión sobre tipos de interés (Ene)</td>
-          <td class="mono right">-</td>
-          <td class="mono right muted">7,25%</td>
         </tr>
         
 
@@ -532,12 +691,12 @@
         
 
         <tr>
-          <td class="mono nowrap">Mié 16 08:30</td>
-          <td class="bold">ID</td>
-          <td class="nowrap"><span style="color:#d97706;font-weight:600;">★★☆</span></td>
-          <td style="font-weight:500;">Decisión de tipos de interés</td>
-          <td class="mono right">6,00%</td>
-          <td class="mono right muted">6,00%</td>
+          <td class="mono nowrap">Mié 16 09:00</td>
+          <td class="bold">CH</td>
+          <td class="nowrap"><span style="color:#64748b;">★☆☆</span></td>
+          <td style="font-weight:500;">Previsiones económicas del SECO</td>
+          <td class="mono right">-</td>
+          <td class="mono right muted">-</td>
         </tr>
         
 
@@ -552,6 +711,26 @@
         
 
         <tr>
+          <td class="mono nowrap">Mié 16 12:00</td>
+          <td class="bold">DE</td>
+          <td class="nowrap"><span style="color:#64748b;">★☆☆</span></td>
+          <td style="font-weight:500;">Informe mensual del Bundesbank</td>
+          <td class="mono right">-</td>
+          <td class="mono right muted">-</td>
+        </tr>
+        
+
+        <tr>
+          <td class="mono nowrap">Mié 16 13:00</td>
+          <td class="bold">US</td>
+          <td class="nowrap"><span style="color:#64748b;">★☆☆</span></td>
+          <td style="font-weight:500;">Tipos de interés hipotecaria a 30 años del MBA</td>
+          <td class="mono right">-</td>
+          <td class="mono right muted">7,35%</td>
+        </tr>
+        
+
+        <tr>
           <td class="mono nowrap">Mié 16 15:00</td>
           <td class="bold">US</td>
           <td class="nowrap"><span style="color:#d97706;font-weight:600;">★★☆</span></td>
@@ -561,13 +740,83 @@
         </tr>
         
 
+        <tr>
+          <td class="mono nowrap">Mié 16 15:00</td>
+          <td class="bold">CH</td>
+          <td class="nowrap"><span style="color:#64748b;">★☆☆</span></td>
+          <td style="font-weight:500;">Boletín trimestral del SNB</td>
+          <td class="mono right">-</td>
+          <td class="mono right muted">-</td>
+        </tr>
+        
+
+        <tr>
+          <td class="mono nowrap">Jue 17 09:00</td>
+          <td class="bold">CH</td>
+          <td class="nowrap"><span style="color:#64748b;">★☆☆</span></td>
+          <td style="font-weight:500;">Previsiones económicas del SECO</td>
+          <td class="mono right">-</td>
+          <td class="mono right muted">-</td>
+        </tr>
+        
+
+        <tr>
+          <td class="mono nowrap">Jue 17 11:00</td>
+          <td class="bold">EU</td>
+          <td class="nowrap"><span style="color:#64748b;">★☆☆</span></td>
+          <td style="font-weight:500;">Cumbre extraordinaria de líderes de la zona euro</td>
+          <td class="mono right">-</td>
+          <td class="mono right muted">-</td>
+        </tr>
+        
+
         <tr class="row-high">
           <td class="mono nowrap">Jue 17 13:00</td>
           <td class="bold">UK</td>
           <td class="nowrap"><span style="color:#b91c1c;font-weight:800;">★★★</span></td>
-          <td style="font-weight:500;">Decisión de tipos del Banco de Inglaterra (BoE) [34/60 esperan subida]</td>
+          <td style="font-weight:500;">Decisión de tipos de interés (Dic)</td>
           <td class="mono right">4,25%</td>
           <td class="mono right muted">4,00%</td>
+        </tr>
+        
+
+        <tr>
+          <td class="mono nowrap">Jue 17 13:00</td>
+          <td class="bold">UK</td>
+          <td class="nowrap"><span style="color:#d97706;font-weight:600;">★★☆</span></td>
+          <td style="font-weight:500;">Banco de Inglaterra: Votos a favor de subir tipos (Dic)</td>
+          <td class="mono right">6</td>
+          <td class="mono right muted">9</td>
+        </tr>
+        
+
+        <tr>
+          <td class="mono nowrap">Jue 17 13:00</td>
+          <td class="bold">UK</td>
+          <td class="nowrap"><span style="color:#d97706;font-weight:600;">★★☆</span></td>
+          <td style="font-weight:500;">Banco de Inglaterra: Votos a favor de recortar tipos (Dic)</td>
+          <td class="mono right">0</td>
+          <td class="mono right muted">0</td>
+        </tr>
+        
+
+        <tr>
+          <td class="mono nowrap">Jue 17 13:00</td>
+          <td class="bold">UK</td>
+          <td class="nowrap"><span style="color:#d97706;font-weight:600;">★★☆</span></td>
+          <td style="font-weight:500;">Banco de Inglaterra: Votos a favor de mantener tipos (Dic)</td>
+          <td class="mono right">0</td>
+          <td class="mono right muted">0</td>
+        </tr>
+        
+
+        <tr>
+          <td class="mono nowrap">Jue 17 13:00</td>
+          <td class="bold">UK</td>
+          <td class="nowrap"><span style="color:#64748b;">★☆☆</span></td>
+          <td style="font-weight:500;">Actas de la reunión de política monetaria del Banco de Inglaterra</td>
+          <td class="mono right">-</td>
+          <td class="mono right muted">-</td>
         </tr>
         
 
@@ -575,9 +824,39 @@
           <td class="mono nowrap">Jue 17 14:15</td>
           <td class="bold">EU</td>
           <td class="nowrap"><span style="color:#b91c1c;font-weight:800;">★★★</span></td>
-          <td style="font-weight:500;">Decisión de tipos del Banco Central Europeo (BCE) [73/73 esperan subida]</td>
+          <td style="font-weight:500;">Decisión del BCE sobre tipos de interés (Dic)</td>
+          <td class="mono right">2,90%</td>
+          <td class="mono right muted">2,65%</td>
+        </tr>
+        
+
+        <tr class="row-high">
+          <td class="mono nowrap">Jue 17 14:15</td>
+          <td class="bold">EU</td>
+          <td class="nowrap"><span style="color:#b91c1c;font-weight:800;">★★★</span></td>
+          <td style="font-weight:500;">Tipo de la facilidad de depósito (Dic)</td>
           <td class="mono right">2,75%</td>
           <td class="mono right muted">2,50%</td>
+        </tr>
+        
+
+        <tr>
+          <td class="mono nowrap">Jue 17 14:15</td>
+          <td class="bold">EU</td>
+          <td class="nowrap"><span style="color:#64748b;">★☆☆</span></td>
+          <td style="font-weight:500;">Tipo de facilidad marginal de crédito del BCE</td>
+          <td class="mono right">-</td>
+          <td class="mono right muted">2,90%</td>
+        </tr>
+        
+
+        <tr>
+          <td class="mono nowrap">Jue 17 14:15</td>
+          <td class="bold">EU</td>
+          <td class="nowrap"><span style="color:#64748b;">★☆☆</span></td>
+          <td style="font-weight:500;">Comunicado del BCE sobre política monetaria</td>
+          <td class="mono right">-</td>
+          <td class="mono right muted">-</td>
         </tr>
         
 
@@ -585,27 +864,87 @@
           <td class="mono nowrap">Jue 17 14:45</td>
           <td class="bold">EU</td>
           <td class="nowrap"><span style="color:#b91c1c;font-weight:800;">★★★</span></td>
-          <td style="font-weight:500;">Rueda de prensa de Christine Lagarde (BCE)</td>
+          <td style="font-weight:500;">Rueda de prensa del BCE</td>
+          <td class="mono right">-</td>
+          <td class="mono right muted">-</td>
+        </tr>
+        
+
+        <tr>
+          <td class="mono nowrap">Jue 17 20:00</td>
+          <td class="bold">UK</td>
+          <td class="nowrap"><span style="color:#64748b;">★☆☆</span></td>
+          <td style="font-weight:500;">Comparecencia de Mann, miembro del CPM del BoE</td>
+          <td class="mono right">-</td>
+          <td class="mono right muted">-</td>
+        </tr>
+        
+
+        <tr>
+          <td class="mono nowrap">Jue 17 22:30</td>
+          <td class="bold">US</td>
+          <td class="nowrap"><span style="color:#64748b;">★☆☆</span></td>
+          <td style="font-weight:500;">Balance general de la Fed</td>
+          <td class="mono right">-</td>
+          <td class="mono right muted">6.743B</td>
+        </tr>
+        
+
+        <tr>
+          <td class="mono nowrap">Jue 17 22:30</td>
+          <td class="bold">US</td>
+          <td class="nowrap"><span style="color:#64748b;">★☆☆</span></td>
+          <td style="font-weight:500;">Saldos de reserva en los bancos de la Reserva Federal</td>
+          <td class="mono right">-</td>
+          <td class="mono right muted">3,042T</td>
+        </tr>
+        
+
+        <tr class="row-high">
+          <td class="mono nowrap">Vie 18 04:00</td>
+          <td class="bold">JP</td>
+          <td class="nowrap"><span style="color:#b91c1c;font-weight:800;">★★★</span></td>
+          <td style="font-weight:500;">Decisión de tipos de interés</td>
+          <td class="mono right">1,50%</td>
+          <td class="mono right muted">1,25%</td>
+        </tr>
+        
+
+        <tr>
+          <td class="mono nowrap">Vie 18 04:00</td>
+          <td class="bold">JP</td>
+          <td class="nowrap"><span style="color:#d97706;font-weight:600;">★★☆</span></td>
+          <td style="font-weight:500;">Declaraciones de política monetaria del BoJ</td>
           <td class="mono right">-</td>
           <td class="mono right muted">-</td>
         </tr>
         
 
         <tr class="row-high">
-          <td class="mono nowrap">Vie 18 ~04:00</td>
+          <td class="mono nowrap">Vie 18 07:30</td>
           <td class="bold">JP</td>
           <td class="nowrap"><span style="color:#b91c1c;font-weight:800;">★★★</span></td>
-          <td style="font-weight:500;">Decisión de tipos del Banco de Japón (BoJ) [70/70 esperan subida]</td>
-          <td class="mono right">1,50%</td>
-          <td class="mono right muted">1,25%</td>
+          <td style="font-weight:500;">Rueda de prensa del Banco de Japón</td>
+          <td class="mono right">-</td>
+          <td class="mono right muted">-</td>
         </tr>
         
 
-        <tr class="row-high">
-          <td class="mono nowrap">Vie 18 ~07:30</td>
-          <td class="bold">JP</td>
-          <td class="nowrap"><span style="color:#b91c1c;font-weight:800;">★★★</span></td>
-          <td style="font-weight:500;">Rueda de prensa de Kazuo Ueda (BoJ)</td>
+        <tr>
+          <td class="mono nowrap">Vie 18 11:00</td>
+          <td class="bold">DE</td>
+          <td class="nowrap"><span style="color:#64748b;">★☆☆</span></td>
+          <td style="font-weight:500;">Informe mensual del Bundesbank</td>
+          <td class="mono right">-</td>
+          <td class="mono right muted">-</td>
+        </tr>
+        
+
+        <tr>
+          <td class="mono nowrap">Vie 18 11:00</td>
+          <td class="bold">EU</td>
+          <td class="nowrap"><span style="color:#64748b;">★☆☆</span></td>
+          <td style="font-weight:500;">Cumbre extraordinaria de líderes de la zona euro</td>
           <td class="mono right">-</td>
           <td class="mono right muted">-</td>
         </tr>
@@ -617,8 +956,8 @@
 
         <div class="cat-block">
           <div class="cat-header">
-            <span>2. Inflación y Precios (IPC / IPP)</span>
-            <span class="cat-count">16 eventos</span>
+            <span>2. Inflación y Precios (IPC / IPP / Vivienda)</span>
+            <span class="cat-count">64 eventos</span>
           </div>
           <table>
             <thead>
@@ -633,26 +972,6 @@
             </thead>
             <tbody>
               
-        <tr>
-          <td class="mono nowrap">Lun 14 07:30</td>
-          <td class="bold">IN</td>
-          <td class="nowrap"><span style="color:#d97706;font-weight:600;">★★☆</span></td>
-          <td style="font-weight:500;">Índice de precios al por mayor (Anual) (Nov)</td>
-          <td class="mono right">11,95%</td>
-          <td class="mono right muted">12,29%</td>
-        </tr>
-        
-
-        <tr>
-          <td class="mono nowrap">Lun 14 11:30</td>
-          <td class="bold">IN</td>
-          <td class="nowrap"><span style="color:#d97706;font-weight:600;">★★☆</span></td>
-          <td style="font-weight:500;">IPC (Anual) (Nov)</td>
-          <td class="mono right">6,30%</td>
-          <td class="mono right muted">6,09%</td>
-        </tr>
-        
-
         <tr>
           <td class="mono nowrap">Lun 14 14:30</td>
           <td class="bold">CA</td>
@@ -684,11 +1003,101 @@
         
 
         <tr>
+          <td class="mono nowrap">Lun 14 14:30</td>
+          <td class="bold">CA</td>
+          <td class="nowrap"><span style="color:#64748b;">★☆☆</span></td>
+          <td style="font-weight:500;">IPC común (Anual) (Nov)</td>
+          <td class="mono right">2,6%</td>
+          <td class="mono right muted">2,5%</td>
+        </tr>
+        
+
+        <tr>
+          <td class="mono nowrap">Lun 14 14:30</td>
+          <td class="bold">CA</td>
+          <td class="nowrap"><span style="color:#64748b;">★☆☆</span></td>
+          <td style="font-weight:500;">IPC (Anual) (Nov)</td>
+          <td class="mono right">2,6%</td>
+          <td class="mono right muted">3,1%</td>
+        </tr>
+        
+
+        <tr>
+          <td class="mono nowrap">Lun 14 14:30</td>
+          <td class="bold">CA</td>
+          <td class="nowrap"><span style="color:#64748b;">★☆☆</span></td>
+          <td style="font-weight:500;">IPC ajustado (Anual) (Nov)</td>
+          <td class="mono right">1,9%</td>
+          <td class="mono right muted">1,8%</td>
+        </tr>
+        
+
+        <tr>
+          <td class="mono nowrap">Lun 14 14:30</td>
+          <td class="bold">CA</td>
+          <td class="nowrap"><span style="color:#64748b;">★☆☆</span></td>
+          <td style="font-weight:500;">IPC medio (Anual) (Nov)</td>
+          <td class="mono right">2,1%</td>
+          <td class="mono right muted">2,0%</td>
+        </tr>
+        
+
+        <tr>
+          <td class="mono nowrap">Lun 14 17:37</td>
+          <td class="bold">UK</td>
+          <td class="nowrap"><span style="color:#64748b;">★☆☆</span></td>
+          <td style="font-weight:500;">Índice Rightmove de precios de la vivienda (Anual) (Dic)</td>
+          <td class="mono right">-</td>
+          <td class="mono right muted">-0,2%</td>
+        </tr>
+        
+
+        <tr>
+          <td class="mono nowrap">Mar 15 02:30</td>
+          <td class="bold">CN</td>
+          <td class="nowrap"><span style="color:#64748b;">★☆☆</span></td>
+          <td style="font-weight:500;">Precios de la vivienda (Anual) (Nov)</td>
+          <td class="mono right">-</td>
+          <td class="mono right muted">-2,4%</td>
+        </tr>
+        
+
+        <tr>
+          <td class="mono nowrap">Mar 15 08:00</td>
+          <td class="bold">DE</td>
+          <td class="nowrap"><span style="color:#64748b;">★☆☆</span></td>
+          <td style="font-weight:500;">Índice de precios al por mayor de Alemania (Anual) (Nov)</td>
+          <td class="mono right">-</td>
+          <td class="mono right muted">8,8%</td>
+        </tr>
+        
+
+        <tr>
+          <td class="mono nowrap">Mar 15 08:00</td>
+          <td class="bold">DE</td>
+          <td class="nowrap"><span style="color:#64748b;">★☆☆</span></td>
+          <td style="font-weight:500;">Índice de precios al por mayor en Alemania (Mensual) (Nov)</td>
+          <td class="mono right">0,5%</td>
+          <td class="mono right muted">0,4%</td>
+        </tr>
+        
+
+        <tr>
           <td class="mono nowrap">Mar 15 08:30</td>
           <td class="bold">CH</td>
           <td class="nowrap"><span style="color:#d97706;font-weight:600;">★★☆</span></td>
           <td style="font-weight:500;">IPP (Mensual) (Nov)</td>
           <td class="mono right">0,8%</td>
+          <td class="mono right muted">0,9%</td>
+        </tr>
+        
+
+        <tr>
+          <td class="mono nowrap">Mar 15 08:30</td>
+          <td class="bold">CH</td>
+          <td class="nowrap"><span style="color:#64748b;">★☆☆</span></td>
+          <td style="font-weight:500;">IPP (Anual) (Nov)</td>
+          <td class="mono right">-</td>
           <td class="mono right muted">0,9%</td>
         </tr>
         
@@ -763,6 +1172,46 @@
         </tr>
         
 
+        <tr>
+          <td class="mono nowrap">Mar 15 14:30</td>
+          <td class="bold">US</td>
+          <td class="nowrap"><span style="color:#64748b;">★☆☆</span></td>
+          <td style="font-weight:500;">IPP subyacente (Anual) (Nov)</td>
+          <td class="mono right">-</td>
+          <td class="mono right muted">5,0%</td>
+        </tr>
+        
+
+        <tr>
+          <td class="mono nowrap">Mar 15 14:30</td>
+          <td class="bold">US</td>
+          <td class="nowrap"><span style="color:#64748b;">★☆☆</span></td>
+          <td style="font-weight:500;">IPP (Anual) (Nov)</td>
+          <td class="mono right">-</td>
+          <td class="mono right muted">6,5%</td>
+        </tr>
+        
+
+        <tr>
+          <td class="mono nowrap">Mar 15 14:30</td>
+          <td class="bold">US</td>
+          <td class="nowrap"><span style="color:#64748b;">★☆☆</span></td>
+          <td style="font-weight:500;">IPP ex. Alimentación/Energía/Transporte (Mensual) (Nov)</td>
+          <td class="mono right">-</td>
+          <td class="mono right muted">0,5%</td>
+        </tr>
+        
+
+        <tr>
+          <td class="mono nowrap">Mar 15 14:30</td>
+          <td class="bold">US</td>
+          <td class="nowrap"><span style="color:#64748b;">★☆☆</span></td>
+          <td style="font-weight:500;">IPP ex. Alimentación/Energía/Transporte (Anual) (Nov)</td>
+          <td class="mono right">-</td>
+          <td class="mono right muted">4,9%</td>
+        </tr>
+        
+
         <tr class="row-high">
           <td class="mono nowrap">Mié 16 08:00</td>
           <td class="bold">UK</td>
@@ -792,6 +1241,376 @@
           <td class="mono right muted">0,5%</td>
         </tr>
         
+
+        <tr>
+          <td class="mono nowrap">Mié 16 08:00</td>
+          <td class="bold">UK</td>
+          <td class="nowrap"><span style="color:#64748b;">★☆☆</span></td>
+          <td style="font-weight:500;">IPP subyacente (Mensual) (Nov)</td>
+          <td class="mono right">-</td>
+          <td class="mono right muted">0,1%</td>
+        </tr>
+        
+
+        <tr>
+          <td class="mono nowrap">Mié 16 08:00</td>
+          <td class="bold">UK</td>
+          <td class="nowrap"><span style="color:#64748b;">★☆☆</span></td>
+          <td style="font-weight:500;">IPP subyacente (Anual) (Nov)</td>
+          <td class="mono right">-</td>
+          <td class="mono right muted">2,9%</td>
+        </tr>
+        
+
+        <tr>
+          <td class="mono nowrap">Mié 16 08:00</td>
+          <td class="bold">UK</td>
+          <td class="nowrap"><span style="color:#64748b;">★☆☆</span></td>
+          <td style="font-weight:500;">IPP - entrada (Anual) (Nov)</td>
+          <td class="mono right">-</td>
+          <td class="mono right muted">10,8%</td>
+        </tr>
+        
+
+        <tr>
+          <td class="mono nowrap">Mié 16 08:00</td>
+          <td class="bold">UK</td>
+          <td class="nowrap"><span style="color:#64748b;">★☆☆</span></td>
+          <td style="font-weight:500;">IPP - salida (Anual) (Nov)</td>
+          <td class="mono right">-</td>
+          <td class="mono right muted">5,1%</td>
+        </tr>
+        
+
+        <tr>
+          <td class="mono nowrap">Mié 16 08:00</td>
+          <td class="bold">UK</td>
+          <td class="nowrap"><span style="color:#64748b;">★☆☆</span></td>
+          <td style="font-weight:500;">Índice de precios al por menor (Mensual) (Nov)</td>
+          <td class="mono right">-</td>
+          <td class="mono right muted">0,6%</td>
+        </tr>
+        
+
+        <tr>
+          <td class="mono nowrap">Mié 16 08:00</td>
+          <td class="bold">UK</td>
+          <td class="nowrap"><span style="color:#64748b;">★☆☆</span></td>
+          <td style="font-weight:500;">Índice de precios al por menor subyacente (Mensual) (Nov)</td>
+          <td class="mono right">-</td>
+          <td class="mono right muted">0,5%</td>
+        </tr>
+        
+
+        <tr>
+          <td class="mono nowrap">Mié 16 08:00</td>
+          <td class="bold">UK</td>
+          <td class="nowrap"><span style="color:#64748b;">★☆☆</span></td>
+          <td style="font-weight:500;">Índice de precios al por menor (Anual) (Nov)</td>
+          <td class="mono right">4,5%</td>
+          <td class="mono right muted">4,2%</td>
+        </tr>
+        
+
+        <tr>
+          <td class="mono nowrap">Mié 16 08:00</td>
+          <td class="bold">UK</td>
+          <td class="nowrap"><span style="color:#64748b;">★☆☆</span></td>
+          <td style="font-weight:500;">IPC, n.a.e (Nov)</td>
+          <td class="mono right">-</td>
+          <td class="mono right muted">144,90</td>
+        </tr>
+        
+
+        <tr>
+          <td class="mono nowrap">Mié 16 08:00</td>
+          <td class="bold">UK</td>
+          <td class="nowrap"><span style="color:#64748b;">★☆☆</span></td>
+          <td style="font-weight:500;">Índice de precios al por menor subyacente (Anual) (Nov)</td>
+          <td class="mono right">-</td>
+          <td class="mono right muted">4,1%</td>
+        </tr>
+        
+
+        <tr>
+          <td class="mono nowrap">Mié 16 08:00</td>
+          <td class="bold">UK</td>
+          <td class="nowrap"><span style="color:#64748b;">★☆☆</span></td>
+          <td style="font-weight:500;">IPC subyacente (Anual) (Nov)</td>
+          <td class="mono right">2,9%</td>
+          <td class="mono right muted">2,8%</td>
+        </tr>
+        
+
+        <tr>
+          <td class="mono nowrap">Mié 16 08:00</td>
+          <td class="bold">UK</td>
+          <td class="nowrap"><span style="color:#64748b;">★☆☆</span></td>
+          <td style="font-weight:500;">IPC subyacente (Mensual) (Nov)</td>
+          <td class="mono right">-</td>
+          <td class="mono right muted">0,3%</td>
+        </tr>
+        
+
+        <tr>
+          <td class="mono nowrap">Mié 16 08:00</td>
+          <td class="bold">UK</td>
+          <td class="nowrap"><span style="color:#64748b;">★☆☆</span></td>
+          <td style="font-weight:500;">IPP - salida (Mensual) (Nov)</td>
+          <td class="mono right">-0,1%</td>
+          <td class="mono right muted">0,4%</td>
+        </tr>
+        
+
+        <tr>
+          <td class="mono nowrap">Mié 16 10:30</td>
+          <td class="bold">UK</td>
+          <td class="nowrap"><span style="color:#64748b;">★☆☆</span></td>
+          <td style="font-weight:500;">Índice de precios de la vivienda (Anual)</td>
+          <td class="mono right">1,0%</td>
+          <td class="mono right muted">1,2%</td>
+        </tr>
+        
+
+        <tr>
+          <td class="mono nowrap">Jue 17 01:00</td>
+          <td class="bold">AU</td>
+          <td class="nowrap"><span style="color:#64748b;">★☆☆</span></td>
+          <td style="font-weight:500;">Expectativas de inflación del MI (Dic)</td>
+          <td class="mono right">-</td>
+          <td class="mono right muted">5,3%</td>
+        </tr>
+        
+
+        <tr class="row-high">
+          <td class="mono nowrap">Jue 17 11:00</td>
+          <td class="bold">EU</td>
+          <td class="nowrap"><span style="color:#b91c1c;font-weight:800;">★★★</span></td>
+          <td style="font-weight:500;">IPC en la zona euro (Anual) (Nov)</td>
+          <td class="mono right">3,7%</td>
+          <td class="mono right muted">3,7%</td>
+        </tr>
+        
+
+        <tr>
+          <td class="mono nowrap">Jue 17 11:00</td>
+          <td class="bold">EU</td>
+          <td class="nowrap"><span style="color:#d97706;font-weight:600;">★★☆</span></td>
+          <td style="font-weight:500;">IPC subyacente en la zona euro (Anual) (Nov)</td>
+          <td class="mono right">2,4%</td>
+          <td class="mono right muted">2,4%</td>
+        </tr>
+        
+
+        <tr>
+          <td class="mono nowrap">Jue 17 11:00</td>
+          <td class="bold">EU</td>
+          <td class="nowrap"><span style="color:#d97706;font-weight:600;">★★☆</span></td>
+          <td style="font-weight:500;">IPC en la zona euro (Mensual) (Nov)</td>
+          <td class="mono right">-0,6%</td>
+          <td class="mono right muted">0,5%</td>
+        </tr>
+        
+
+        <tr>
+          <td class="mono nowrap">Jue 17 11:00</td>
+          <td class="bold">EU</td>
+          <td class="nowrap"><span style="color:#64748b;">★☆☆</span></td>
+          <td style="font-weight:500;">IAPC exc. energía y alimentación (Mensual) (Nov)</td>
+          <td class="mono right">-0,6%</td>
+          <td class="mono right muted">0,3%</td>
+        </tr>
+        
+
+        <tr>
+          <td class="mono nowrap">Jue 17 11:00</td>
+          <td class="bold">EU</td>
+          <td class="nowrap"><span style="color:#64748b;">★☆☆</span></td>
+          <td style="font-weight:500;">IPC subyacente en la zona euro (Mensual) (Nov)</td>
+          <td class="mono right">-0,7%</td>
+          <td class="mono right muted">-0,7%</td>
+        </tr>
+        
+
+        <tr>
+          <td class="mono nowrap">Jue 17 11:00</td>
+          <td class="bold">EU</td>
+          <td class="nowrap"><span style="color:#64748b;">★☆☆</span></td>
+          <td style="font-weight:500;">IAPC exc. energía y alimentación (Anual) (Nov)</td>
+          <td class="mono right">2,1%</td>
+          <td class="mono right muted">2,1%</td>
+        </tr>
+        
+
+        <tr>
+          <td class="mono nowrap">Jue 17 11:00</td>
+          <td class="bold">EU</td>
+          <td class="nowrap"><span style="color:#64748b;">★☆☆</span></td>
+          <td style="font-weight:500;">IPC excluido el tabaco en la zona euro (Mensual) (Nov)</td>
+          <td class="mono right">-</td>
+          <td class="mono right muted">0,5%</td>
+        </tr>
+        
+
+        <tr>
+          <td class="mono nowrap">Jue 17 11:00</td>
+          <td class="bold">EU</td>
+          <td class="nowrap"><span style="color:#64748b;">★☆☆</span></td>
+          <td style="font-weight:500;">IPC excluido el tabaco en la zona euro (Anual) (Nov)</td>
+          <td class="mono right">-</td>
+          <td class="mono right muted">4,0%</td>
+        </tr>
+        
+
+        <tr>
+          <td class="mono nowrap">Jue 17 11:00</td>
+          <td class="bold">EU</td>
+          <td class="nowrap"><span style="color:#64748b;">★☆☆</span></td>
+          <td style="font-weight:500;">IPC, n.a.e (Nov)</td>
+          <td class="mono right">104,15</td>
+          <td class="mono right muted">104,80</td>
+        </tr>
+        
+
+        <tr>
+          <td class="mono nowrap">Jue 17 14:30</td>
+          <td class="bold">US</td>
+          <td class="nowrap"><span style="color:#64748b;">★☆☆</span></td>
+          <td style="font-weight:500;">Índice de precios de exportación (Mensual) (Nov)</td>
+          <td class="mono right">-</td>
+          <td class="mono right muted">1,1%</td>
+        </tr>
+        
+
+        <tr>
+          <td class="mono nowrap">Jue 17 14:30</td>
+          <td class="bold">US</td>
+          <td class="nowrap"><span style="color:#64748b;">★☆☆</span></td>
+          <td style="font-weight:500;">Índice de Precios de Importación (Mensual) (Nov)</td>
+          <td class="mono right">-0,4%</td>
+          <td class="mono right muted">1,1%</td>
+        </tr>
+        
+
+        <tr>
+          <td class="mono nowrap">Jue 17 14:30</td>
+          <td class="bold">US</td>
+          <td class="nowrap"><span style="color:#d97706;font-weight:600;">★★☆</span></td>
+          <td style="font-weight:500;">Índice de precios en el sector manufacturero de la Fed de Filadelfia (Dic)</td>
+          <td class="mono right">-</td>
+          <td class="mono right muted">58,20</td>
+        </tr>
+        
+
+        <tr>
+          <td class="mono nowrap">Jue 17 14:30</td>
+          <td class="bold">CA</td>
+          <td class="nowrap"><span style="color:#64748b;">★☆☆</span></td>
+          <td style="font-weight:500;">Índice de precios de materias primas (Mensual) (Nov)</td>
+          <td class="mono right">-2,2%</td>
+          <td class="mono right muted">-1,0%</td>
+        </tr>
+        
+
+        <tr>
+          <td class="mono nowrap">Jue 17 14:30</td>
+          <td class="bold">CA</td>
+          <td class="nowrap"><span style="color:#64748b;">★☆☆</span></td>
+          <td style="font-weight:500;">Índice de precios de viviendas nuevas (Mensual) (Nov)</td>
+          <td class="mono right">-</td>
+          <td class="mono right muted">-0,2%</td>
+        </tr>
+        
+
+        <tr>
+          <td class="mono nowrap">Jue 17 22:45</td>
+          <td class="bold">NZ</td>
+          <td class="nowrap"><span style="color:#64748b;">★☆☆</span></td>
+          <td style="font-weight:500;">Índice de precios de alimentación (Mensual) (Nov)</td>
+          <td class="mono right">-</td>
+          <td class="mono right muted">-0,4%</td>
+        </tr>
+        
+
+        <tr class="row-high">
+          <td class="mono nowrap">Vie 18 00:30</td>
+          <td class="bold">JP</td>
+          <td class="nowrap"><span style="color:#b91c1c;font-weight:800;">★★★</span></td>
+          <td style="font-weight:500;">IPC subyacente (Anual) (Nov)</td>
+          <td class="mono right">2,6%</td>
+          <td class="mono right muted">2,2%</td>
+        </tr>
+        
+
+        <tr>
+          <td class="mono nowrap">Vie 18 00:30</td>
+          <td class="bold">JP</td>
+          <td class="nowrap"><span style="color:#64748b;">★☆☆</span></td>
+          <td style="font-weight:500;">IPC nacional (Mensual) (Nov)</td>
+          <td class="mono right">-</td>
+          <td class="mono right muted">0,5%</td>
+        </tr>
+        
+
+        <tr>
+          <td class="mono nowrap">Vie 18 00:30</td>
+          <td class="bold">JP</td>
+          <td class="nowrap"><span style="color:#64748b;">★☆☆</span></td>
+          <td style="font-weight:500;">IPC, n.a.e (Mensual) (Nov)</td>
+          <td class="mono right">-</td>
+          <td class="mono right muted">0,8%</td>
+        </tr>
+        
+
+        <tr>
+          <td class="mono nowrap">Vie 18 00:30</td>
+          <td class="bold">JP</td>
+          <td class="nowrap"><span style="color:#64748b;">★☆☆</span></td>
+          <td style="font-weight:500;">IPC nacional (Anual) (Nov)</td>
+          <td class="mono right">-</td>
+          <td class="mono right muted">2,3%</td>
+        </tr>
+        
+
+        <tr>
+          <td class="mono nowrap">Vie 18 08:00</td>
+          <td class="bold">DE</td>
+          <td class="nowrap"><span style="color:#d97706;font-weight:600;">★★☆</span></td>
+          <td style="font-weight:500;">IPP de Alemania (Mensual) (Nov)</td>
+          <td class="mono right">-0,1%</td>
+          <td class="mono right muted">1,4%</td>
+        </tr>
+        
+
+        <tr>
+          <td class="mono nowrap">Vie 18 08:00</td>
+          <td class="bold">DE</td>
+          <td class="nowrap"><span style="color:#d97706;font-weight:600;">★★☆</span></td>
+          <td style="font-weight:500;">IPP de Alemania (Anual) (Nov)</td>
+          <td class="mono right">-</td>
+          <td class="mono right muted">8,1%</td>
+        </tr>
+        
+
+        <tr>
+          <td class="mono nowrap">Vie 18 16:00</td>
+          <td class="bold">US</td>
+          <td class="nowrap"><span style="color:#d97706;font-weight:600;">★★☆</span></td>
+          <td style="font-weight:500;">Expectativas de inflación de la Universidad de Michigan (Dic)</td>
+          <td class="mono right">3,5%</td>
+          <td class="mono right muted">3,5%</td>
+        </tr>
+        
+
+        <tr>
+          <td class="mono nowrap">Vie 18 16:00</td>
+          <td class="bold">US</td>
+          <td class="nowrap"><span style="color:#64748b;">★☆☆</span></td>
+          <td style="font-weight:500;">Previsiones de inflación a 5 años de la Universidad de Michigan (Dic)</td>
+          <td class="mono right">3,2%</td>
+          <td class="mono right muted">3,2%</td>
+        </tr>
+        
             </tbody>
           </table>
         </div>
@@ -799,8 +1618,8 @@
 
         <div class="cat-block">
           <div class="cat-header">
-            <span>3. Crecimiento, Industria, PMIs y Confianza</span>
-            <span class="cat-count">25 eventos</span>
+            <span>3. Crecimiento (PIB), Industria, PMIs y Vivienda</span>
+            <span class="cat-count">78 eventos</span>
           </div>
           <table>
             <thead>
@@ -816,12 +1635,142 @@
             <tbody>
               
         <tr>
+          <td class="mono nowrap">Lun 14 00:50</td>
+          <td class="bold">JP</td>
+          <td class="nowrap"><span style="color:#d97706;font-weight:600;">★★☆</span></td>
+          <td style="font-weight:500;">Encuesta Tankan: grandes empresas manufactureras (4T)</td>
+          <td class="mono right">26</td>
+          <td class="mono right muted">24</td>
+        </tr>
+        
+
+        <tr>
+          <td class="mono nowrap">Lun 14 00:50</td>
+          <td class="bold">JP</td>
+          <td class="nowrap"><span style="color:#d97706;font-weight:600;">★★☆</span></td>
+          <td style="font-weight:500;">Encuesta Tankan: grandes empresas no manufactureras (4T)</td>
+          <td class="mono right">35</td>
+          <td class="mono right muted">35</td>
+        </tr>
+        
+
+        <tr>
+          <td class="mono nowrap">Lun 14 00:50</td>
+          <td class="bold">JP</td>
+          <td class="nowrap"><span style="color:#d97706;font-weight:600;">★★☆</span></td>
+          <td style="font-weight:500;">Encuesta Tankan: previsiones de la gran industria manufacturera (4T)</td>
+          <td class="mono right">23</td>
+          <td class="mono right muted">21</td>
+        </tr>
+        
+
+        <tr>
+          <td class="mono nowrap">Lun 14 00:50</td>
+          <td class="bold">JP</td>
+          <td class="nowrap"><span style="color:#d97706;font-weight:600;">★★☆</span></td>
+          <td style="font-weight:500;">Encuesta Tankan: Capex en la gran industria (4T)</td>
+          <td class="mono right">-</td>
+          <td class="mono right muted">11,3%</td>
+        </tr>
+        
+
+        <tr>
+          <td class="mono nowrap">Lun 14 00:50</td>
+          <td class="bold">JP</td>
+          <td class="nowrap"><span style="color:#d97706;font-weight:600;">★★☆</span></td>
+          <td style="font-weight:500;">Encuesta Tankan: Capex en la pequeña industria (4T)</td>
+          <td class="mono right">-</td>
+          <td class="mono right muted">-4,7%</td>
+        </tr>
+        
+
+        <tr>
+          <td class="mono nowrap">Lun 14 00:50</td>
+          <td class="bold">JP</td>
+          <td class="nowrap"><span style="color:#d97706;font-weight:600;">★★☆</span></td>
+          <td style="font-weight:500;">Índice Tankan: pequeñas empresas manufactureras (4T)</td>
+          <td class="mono right">15</td>
+          <td class="mono right muted">14</td>
+        </tr>
+        
+
+        <tr>
+          <td class="mono nowrap">Lun 14 00:50</td>
+          <td class="bold">JP</td>
+          <td class="nowrap"><span style="color:#d97706;font-weight:600;">★★☆</span></td>
+          <td style="font-weight:500;">Índice Tankan: pequeñas empresas no manufactureras (4T)</td>
+          <td class="mono right">14</td>
+          <td class="mono right muted">15</td>
+        </tr>
+        
+
+        <tr>
+          <td class="mono nowrap">Lun 14 00:50</td>
+          <td class="bold">JP</td>
+          <td class="nowrap"><span style="color:#d97706;font-weight:600;">★★☆</span></td>
+          <td style="font-weight:500;">Índice de difusión Tankan: pequeñas empresas manufactureras (4T)</td>
+          <td class="mono right">12</td>
+          <td class="mono right muted">12</td>
+        </tr>
+        
+
+        <tr>
+          <td class="mono nowrap">Lun 14 00:50</td>
+          <td class="bold">JP</td>
+          <td class="nowrap"><span style="color:#d97706;font-weight:600;">★★☆</span></td>
+          <td style="font-weight:500;">Índice de difusión Tankan: grandes empresas no manufactureras (4T)</td>
+          <td class="mono right">29</td>
+          <td class="mono right muted">30</td>
+        </tr>
+        
+
+        <tr>
+          <td class="mono nowrap">Lun 14 00:50</td>
+          <td class="bold">JP</td>
+          <td class="nowrap"><span style="color:#d97706;font-weight:600;">★★☆</span></td>
+          <td style="font-weight:500;">Índice de difusión Tankan: pequeñas empresas no manufactureras (4T)</td>
+          <td class="mono right">9</td>
+          <td class="mono right muted">10</td>
+        </tr>
+        
+
+        <tr>
           <td class="mono nowrap">Lun 14 05:30</td>
           <td class="bold">JP</td>
           <td class="nowrap"><span style="color:#d97706;font-weight:600;">★★☆</span></td>
           <td style="font-weight:500;">Producción industrial (Mensual) (Oct)</td>
           <td class="mono right">-1,6%</td>
           <td class="mono right muted">-1,6%</td>
+        </tr>
+        
+
+        <tr>
+          <td class="mono nowrap">Lun 14 05:30</td>
+          <td class="bold">JP</td>
+          <td class="nowrap"><span style="color:#64748b;">★☆☆</span></td>
+          <td style="font-weight:500;">Tasa de utilización de la capacidad instalada (Mensual) (Oct)</td>
+          <td class="mono right">-</td>
+          <td class="mono right muted">1,6%</td>
+        </tr>
+        
+
+        <tr>
+          <td class="mono nowrap">Lun 14 14:30</td>
+          <td class="bold">CA</td>
+          <td class="nowrap"><span style="color:#64748b;">★☆☆</span></td>
+          <td style="font-weight:500;">Tasa de utilización de la capacidad instalada (Oct)</td>
+          <td class="mono right">-</td>
+          <td class="mono right muted">81,5%</td>
+        </tr>
+        
+
+        <tr>
+          <td class="mono nowrap">Lun 14 22:45</td>
+          <td class="bold">NZ</td>
+          <td class="nowrap"><span style="color:#d97706;font-weight:600;">★★☆</span></td>
+          <td style="font-weight:500;">Cuenta corriente (% del PIB) (3T)</td>
+          <td class="mono right">-</td>
+          <td class="mono right muted">-3,20%</td>
         </tr>
         
 
@@ -842,16 +1791,6 @@
           <td style="font-weight:500;">Índice de Producción Industrial (Anual) (Nov)</td>
           <td class="mono right">4,9%</td>
           <td class="mono right muted">4,8%</td>
-        </tr>
-        
-
-        <tr>
-          <td class="mono nowrap">Mar 15 03:00</td>
-          <td class="bold">CN</td>
-          <td class="nowrap"><span style="color:#d97706;font-weight:600;">★★☆</span></td>
-          <td style="font-weight:500;">Gasto en capital fijo (Anual) (Nov)</td>
-          <td class="mono right">-8,3%</td>
-          <td class="mono right muted">-8,1%</td>
         </tr>
         
 
@@ -896,6 +1835,16 @@
         
 
         <tr>
+          <td class="mono nowrap">Mar 15 11:00</td>
+          <td class="bold">EU</td>
+          <td class="nowrap"><span style="color:#64748b;">★☆☆</span></td>
+          <td style="font-weight:500;">Producción industrial en la zona euro (Anual) (Oct)</td>
+          <td class="mono right">-</td>
+          <td class="mono right muted">-1,5%</td>
+        </tr>
+        
+
+        <tr>
           <td class="mono nowrap">Mar 15 14:15</td>
           <td class="bold">CA</td>
           <td class="nowrap"><span style="color:#d97706;font-weight:600;">★★☆</span></td>
@@ -916,6 +1865,76 @@
         
 
         <tr>
+          <td class="mono nowrap">Mar 15 23:00</td>
+          <td class="bold">AU</td>
+          <td class="nowrap"><span style="color:#64748b;">★☆☆</span></td>
+          <td style="font-weight:500;">PMI manufacturero y de los servicios (Dic)</td>
+          <td class="mono right">-</td>
+          <td class="mono right muted">46,30</td>
+        </tr>
+        
+
+        <tr>
+          <td class="mono nowrap">Mar 15 23:00</td>
+          <td class="bold">AU</td>
+          <td class="nowrap"><span style="color:#64748b;">★☆☆</span></td>
+          <td style="font-weight:500;">PMI del sector servicios (Dic)</td>
+          <td class="mono right">-</td>
+          <td class="mono right muted">46,3</td>
+        </tr>
+        
+
+        <tr>
+          <td class="mono nowrap">Mar 15 23:00</td>
+          <td class="bold">AU</td>
+          <td class="nowrap"><span style="color:#64748b;">★☆☆</span></td>
+          <td style="font-weight:500;">PMI del sector manufacturero (Dic)</td>
+          <td class="mono right">-</td>
+          <td class="mono right muted">49,1</td>
+        </tr>
+        
+
+        <tr>
+          <td class="mono nowrap">Mié 16 00:30</td>
+          <td class="bold">AU</td>
+          <td class="nowrap"><span style="color:#64748b;">★☆☆</span></td>
+          <td style="font-weight:500;">Indicador adelantado del Melbourne Institute (Mensual)</td>
+          <td class="mono right">-</td>
+          <td class="mono right muted">0,0%</td>
+        </tr>
+        
+
+        <tr>
+          <td class="mono nowrap">Mié 16 00:50</td>
+          <td class="bold">JP</td>
+          <td class="nowrap"><span style="color:#64748b;">★☆☆</span></td>
+          <td style="font-weight:500;">Pedidos de maquinaria (subyacente) (Mensual) (Oct)</td>
+          <td class="mono right">1,6%</td>
+          <td class="mono right muted">-0,3%</td>
+        </tr>
+        
+
+        <tr>
+          <td class="mono nowrap">Mié 16 00:50</td>
+          <td class="bold">JP</td>
+          <td class="nowrap"><span style="color:#64748b;">★☆☆</span></td>
+          <td style="font-weight:500;">Pedidos de maquinaria (subyacente) (Anual) (Oct)</td>
+          <td class="mono right">9,5%</td>
+          <td class="mono right muted">13,4%</td>
+        </tr>
+        
+
+        <tr>
+          <td class="mono nowrap">Mié 16 01:00</td>
+          <td class="bold">AU</td>
+          <td class="nowrap"><span style="color:#64748b;">★☆☆</span></td>
+          <td style="font-weight:500;">Indicador adelantado del Melbourne Institute (Mensual) (Nov)</td>
+          <td class="mono right">-</td>
+          <td class="mono right muted">-0,0%</td>
+        </tr>
+        
+
+        <tr>
           <td class="mono nowrap">Mié 16 01:30</td>
           <td class="bold">JP</td>
           <td class="nowrap"><span style="color:#d97706;font-weight:600;">★★☆</span></td>
@@ -926,22 +1945,32 @@
         
 
         <tr>
-          <td class="mono nowrap">Mié 16 09:15</td>
-          <td class="bold">FR</td>
-          <td class="nowrap"><span style="color:#d97706;font-weight:600;">★★☆</span></td>
-          <td style="font-weight:500;">PMI de servicios de Francia (Dic)</td>
-          <td class="mono right">48,1</td>
-          <td class="mono right muted">47,7</td>
+          <td class="mono nowrap">Mié 16 01:30</td>
+          <td class="bold">JP</td>
+          <td class="nowrap"><span style="color:#64748b;">★☆☆</span></td>
+          <td style="font-weight:500;">PMI manufacturero y de los servicios (Dic)</td>
+          <td class="mono right">-</td>
+          <td class="mono right muted">51,70</td>
         </tr>
         
 
         <tr>
-          <td class="mono nowrap">Mié 16 09:15</td>
-          <td class="bold">FR</td>
-          <td class="nowrap"><span style="color:#d97706;font-weight:600;">★★☆</span></td>
-          <td style="font-weight:500;">PMI manufacturero de Francia (Dic)</td>
-          <td class="mono right">48,0</td>
-          <td class="mono right muted">47,6</td>
+          <td class="mono nowrap">Mié 16 01:30</td>
+          <td class="bold">JP</td>
+          <td class="nowrap"><span style="color:#64748b;">★☆☆</span></td>
+          <td style="font-weight:500;">PMI manufacturero (Dic)</td>
+          <td class="mono right">53,5</td>
+          <td class="mono right muted">53,6</td>
+        </tr>
+        
+
+        <tr>
+          <td class="mono nowrap">Mié 16 05:30</td>
+          <td class="bold">JP</td>
+          <td class="nowrap"><span style="color:#64748b;">★☆☆</span></td>
+          <td style="font-weight:500;">Índice de la actividad del sector terciario (Oct)</td>
+          <td class="mono right">-</td>
+          <td class="mono right muted">3,50</td>
         </tr>
         
 
@@ -962,6 +1991,16 @@
           <td style="font-weight:500;">PMI de servicios de Alemania (Dic)</td>
           <td class="mono right">54,7</td>
           <td class="mono right muted">55,1</td>
+        </tr>
+        
+
+        <tr>
+          <td class="mono nowrap">Mié 16 09:30</td>
+          <td class="bold">DE</td>
+          <td class="nowrap"><span style="color:#64748b;">★☆☆</span></td>
+          <td style="font-weight:500;">PMI compuesto de Alemania (Dic)</td>
+          <td class="mono right">-</td>
+          <td class="mono right muted">55,9</td>
         </tr>
         
 
@@ -1016,6 +2055,16 @@
         
 
         <tr>
+          <td class="mono nowrap">Mié 16 10:30</td>
+          <td class="bold">UK</td>
+          <td class="nowrap"><span style="color:#64748b;">★☆☆</span></td>
+          <td style="font-weight:500;">PMI manufacturero (Dic)</td>
+          <td class="mono right">52,7</td>
+          <td class="mono right muted">53,0</td>
+        </tr>
+        
+
+        <tr>
           <td class="mono nowrap">Mié 16 15:15</td>
           <td class="bold">US</td>
           <td class="nowrap"><span style="color:#d97706;font-weight:600;">★★☆</span></td>
@@ -1032,6 +2081,26 @@
           <td style="font-weight:500;">Índice de producción industrial (Mensual) (Nov)</td>
           <td class="mono right">0,1%</td>
           <td class="mono right muted">-0,4%</td>
+        </tr>
+        
+
+        <tr>
+          <td class="mono nowrap">Mié 16 15:15</td>
+          <td class="bold">US</td>
+          <td class="nowrap"><span style="color:#64748b;">★☆☆</span></td>
+          <td style="font-weight:500;">Producción manufacturera (Mensual) (Nov)</td>
+          <td class="mono right">-</td>
+          <td class="mono right muted">0,3%</td>
+        </tr>
+        
+
+        <tr>
+          <td class="mono nowrap">Mié 16 15:15</td>
+          <td class="bold">US</td>
+          <td class="nowrap"><span style="color:#64748b;">★☆☆</span></td>
+          <td style="font-weight:500;">Tasa de utilización de la capacidad instalada (Nov)</td>
+          <td class="mono right">76,8%</td>
+          <td class="mono right muted">76,4%</td>
         </tr>
         
 
@@ -1064,6 +2133,286 @@
           <td class="mono right muted">53,7</td>
         </tr>
         
+
+        <tr>
+          <td class="mono nowrap">Mié 16 17:30</td>
+          <td class="bold">US</td>
+          <td class="nowrap"><span style="color:#64748b;">★☆☆</span></td>
+          <td style="font-weight:500;">GDPNow de la Fed de Atlanta (4T)</td>
+          <td class="mono right">1,5%</td>
+          <td class="mono right muted">1,5%</td>
+        </tr>
+        
+
+        <tr>
+          <td class="mono nowrap">Mié 16 22:45</td>
+          <td class="bold">NZ</td>
+          <td class="nowrap"><span style="color:#64748b;">★☆☆</span></td>
+          <td style="font-weight:500;">PIB (Trimestral) (3T)</td>
+          <td class="mono right">0,5%</td>
+          <td class="mono right muted">0,2%</td>
+        </tr>
+        
+
+        <tr>
+          <td class="mono nowrap">Mié 16 22:45</td>
+          <td class="bold">NZ</td>
+          <td class="nowrap"><span style="color:#64748b;">★☆☆</span></td>
+          <td style="font-weight:500;">PIB promedio anual (3T)</td>
+          <td class="mono right">-</td>
+          <td class="mono right muted">1,7%</td>
+        </tr>
+        
+
+        <tr>
+          <td class="mono nowrap">Mié 16 22:45</td>
+          <td class="bold">NZ</td>
+          <td class="nowrap"><span style="color:#64748b;">★☆☆</span></td>
+          <td style="font-weight:500;">PIB (Anual) (3T)</td>
+          <td class="mono right">2,1%</td>
+          <td class="mono right muted">2,6%</td>
+        </tr>
+        
+
+        <tr>
+          <td class="mono nowrap">Mié 16 22:45</td>
+          <td class="bold">NZ</td>
+          <td class="nowrap"><span style="color:#64748b;">★☆☆</span></td>
+          <td style="font-weight:500;">PIB - Gasto (Trimestral) (3T)</td>
+          <td class="mono right">-</td>
+          <td class="mono right muted">0,4%</td>
+        </tr>
+        
+
+        <tr class="row-high">
+          <td class="mono nowrap">Jue 17 10:00</td>
+          <td class="bold">DE</td>
+          <td class="nowrap"><span style="color:#b91c1c;font-weight:800;">★★★</span></td>
+          <td style="font-weight:500;">Índice Ifo de confianza empresarial en Alemania (Dic)</td>
+          <td class="mono right">90,7</td>
+          <td class="mono right muted">90,6</td>
+        </tr>
+        
+
+        <tr>
+          <td class="mono nowrap">Jue 17 10:00</td>
+          <td class="bold">DE</td>
+          <td class="nowrap"><span style="color:#64748b;">★☆☆</span></td>
+          <td style="font-weight:500;">Situación actual de Alemania (Dic)</td>
+          <td class="mono right">-</td>
+          <td class="mono right muted">89,4</td>
+        </tr>
+        
+
+        <tr>
+          <td class="mono nowrap">Jue 17 10:00</td>
+          <td class="bold">DE</td>
+          <td class="nowrap"><span style="color:#64748b;">★☆☆</span></td>
+          <td style="font-weight:500;">Expectativas empresariales de Alemania (Dic)</td>
+          <td class="mono right">-</td>
+          <td class="mono right muted">91,9</td>
+        </tr>
+        
+
+        <tr class="row-high">
+          <td class="mono nowrap">Jue 17 14:30</td>
+          <td class="bold">US</td>
+          <td class="nowrap"><span style="color:#b91c1c;font-weight:800;">★★★</span></td>
+          <td style="font-weight:500;">Índice manufacturero de la Fed de Filadelfia (Dic)</td>
+          <td class="mono right">11,8</td>
+          <td class="mono right muted">6,3</td>
+        </tr>
+        
+
+        <tr>
+          <td class="mono nowrap">Jue 17 14:30</td>
+          <td class="bold">US</td>
+          <td class="nowrap"><span style="color:#64748b;">★☆☆</span></td>
+          <td style="font-weight:500;">Inicios de construcción de viviendas (Mensual) (Nov)</td>
+          <td class="mono right">-</td>
+          <td class="mono right muted">9,9%</td>
+        </tr>
+        
+
+        <tr>
+          <td class="mono nowrap">Jue 17 14:30</td>
+          <td class="bold">US</td>
+          <td class="nowrap"><span style="color:#d97706;font-weight:600;">★★☆</span></td>
+          <td style="font-weight:500;">Inicios de viviendas (Nov)</td>
+          <td class="mono right">1,260M</td>
+          <td class="mono right muted">1,309M</td>
+        </tr>
+        
+
+        <tr>
+          <td class="mono nowrap">Jue 17 14:30</td>
+          <td class="bold">US</td>
+          <td class="nowrap"><span style="color:#d97706;font-weight:600;">★★☆</span></td>
+          <td style="font-weight:500;">Permisos de construcción (Nov)</td>
+          <td class="mono right">1,310M</td>
+          <td class="mono right muted">1,297M</td>
+        </tr>
+        
+
+        <tr>
+          <td class="mono nowrap">Jue 17 14:30</td>
+          <td class="bold">US</td>
+          <td class="nowrap"><span style="color:#64748b;">★☆☆</span></td>
+          <td style="font-weight:500;">Informe de empleo de la Fed de Filadelfia (Dic)</td>
+          <td class="mono right">-</td>
+          <td class="mono right muted">11,6</td>
+        </tr>
+        
+
+        <tr>
+          <td class="mono nowrap">Jue 17 14:30</td>
+          <td class="bold">US</td>
+          <td class="nowrap"><span style="color:#64748b;">★☆☆</span></td>
+          <td style="font-weight:500;">Condiciones de negocio de la Fed de Filadelfia (Dic)</td>
+          <td class="mono right">-</td>
+          <td class="mono right muted">33,6</td>
+        </tr>
+        
+
+        <tr>
+          <td class="mono nowrap">Jue 17 14:30</td>
+          <td class="bold">US</td>
+          <td class="nowrap"><span style="color:#64748b;">★☆☆</span></td>
+          <td style="font-weight:500;">Índice de nuevos pedidos de la Fed de Filadelfia (Dic)</td>
+          <td class="mono right">-</td>
+          <td class="mono right muted">-0,4</td>
+        </tr>
+        
+
+        <tr>
+          <td class="mono nowrap">Jue 17 14:30</td>
+          <td class="bold">US</td>
+          <td class="nowrap"><span style="color:#d97706;font-weight:600;">★★☆</span></td>
+          <td style="font-weight:500;">Permisos de construcción (Mensual) (Nov)</td>
+          <td class="mono right">-</td>
+          <td class="mono right muted">-7,2%</td>
+        </tr>
+        
+
+        <tr>
+          <td class="mono nowrap">Jue 17 16:00</td>
+          <td class="bold">US</td>
+          <td class="nowrap"><span style="color:#64748b;">★☆☆</span></td>
+          <td style="font-weight:500;">GDPNow de la Fed de Atlanta (4T)</td>
+          <td class="mono right">-</td>
+          <td class="mono right muted">-</td>
+        </tr>
+        
+
+        <tr>
+          <td class="mono nowrap">Jue 17 16:00</td>
+          <td class="bold">US</td>
+          <td class="nowrap"><span style="color:#d97706;font-weight:600;">★★☆</span></td>
+          <td style="font-weight:500;">Venta de viviendas pendientes (Mensual) (Nov)</td>
+          <td class="mono right">1,0%</td>
+          <td class="mono right muted">-4,7%</td>
+        </tr>
+        
+
+        <tr>
+          <td class="mono nowrap">Jue 17 16:00</td>
+          <td class="bold">US</td>
+          <td class="nowrap"><span style="color:#64748b;">★☆☆</span></td>
+          <td style="font-weight:500;">Índice de viviendas pendientes de venta (Nov)</td>
+          <td class="mono right">-</td>
+          <td class="mono right muted">63,0</td>
+        </tr>
+        
+
+        <tr>
+          <td class="mono nowrap">Jue 17 17:00</td>
+          <td class="bold">US</td>
+          <td class="nowrap"><span style="color:#64748b;">★☆☆</span></td>
+          <td style="font-weight:500;">Índice manufacturero de la Fed de Kansas City (Dic)</td>
+          <td class="mono right">-</td>
+          <td class="mono right muted">23</td>
+        </tr>
+        
+
+        <tr>
+          <td class="mono nowrap">Jue 17 17:00</td>
+          <td class="bold">US</td>
+          <td class="nowrap"><span style="color:#64748b;">★☆☆</span></td>
+          <td style="font-weight:500;">Índice compuesto de la Fed de Kansas City (Dic)</td>
+          <td class="mono right">-</td>
+          <td class="mono right muted">18</td>
+        </tr>
+        
+
+        <tr>
+          <td class="mono nowrap">Vie 18 01:00</td>
+          <td class="bold">NZ</td>
+          <td class="nowrap"><span style="color:#64748b;">★☆☆</span></td>
+          <td style="font-weight:500;">Índice ANZ de confianza empresarial (Dic)</td>
+          <td class="mono right">-</td>
+          <td class="mono right muted">57,0</td>
+        </tr>
+        
+
+        <tr>
+          <td class="mono nowrap">Vie 18 01:00</td>
+          <td class="bold">NZ</td>
+          <td class="nowrap"><span style="color:#64748b;">★☆☆</span></td>
+          <td style="font-weight:500;">Expectativas empresariales del National Bank of New Zealand (Dic)</td>
+          <td class="mono right">-</td>
+          <td class="mono right muted">49,6%</td>
+        </tr>
+        
+
+        <tr>
+          <td class="mono nowrap">Vie 18 11:00</td>
+          <td class="bold">EU</td>
+          <td class="nowrap"><span style="color:#64748b;">★☆☆</span></td>
+          <td style="font-weight:500;">Producción del sector de la construcción (Mensual) (Oct)</td>
+          <td class="mono right">-</td>
+          <td class="mono right muted">0,10%</td>
+        </tr>
+        
+
+        <tr>
+          <td class="mono nowrap">Vie 18 12:00</td>
+          <td class="bold">UK</td>
+          <td class="nowrap"><span style="color:#64748b;">★☆☆</span></td>
+          <td style="font-weight:500;">Índice CBI de tendencias industriales (Dic)</td>
+          <td class="mono right">-13</td>
+          <td class="mono right muted">-12</td>
+        </tr>
+        
+
+        <tr>
+          <td class="mono nowrap">Vie 18 12:00</td>
+          <td class="bold">UK</td>
+          <td class="nowrap"><span style="color:#64748b;">★☆☆</span></td>
+          <td style="font-weight:500;">Encuesta CBI sobre el sector de la distribución</td>
+          <td class="mono right">-</td>
+          <td class="mono right muted">9</td>
+        </tr>
+        
+
+        <tr>
+          <td class="mono nowrap">Vie 18 16:00</td>
+          <td class="bold">US</td>
+          <td class="nowrap"><span style="color:#64748b;">★☆☆</span></td>
+          <td style="font-weight:500;">Índice principal de EE.UU. (Mensual) (Nov)</td>
+          <td class="mono right">-0,1%</td>
+          <td class="mono right muted">-0,3%</td>
+        </tr>
+        
+
+        <tr>
+          <td class="mono nowrap">Sáb 19 12:00</td>
+          <td class="bold">UK</td>
+          <td class="nowrap"><span style="color:#64748b;">★☆☆</span></td>
+          <td style="font-weight:500;">Índice CBI de tendencias industriales</td>
+          <td class="mono right">-</td>
+          <td class="mono right muted">-12</td>
+        </tr>
+        
             </tbody>
           </table>
         </div>
@@ -1072,7 +2421,7 @@
         <div class="cat-block">
           <div class="cat-header">
             <span>4. Empleo, Salarios y Consumo</span>
-            <span class="cat-count">12 eventos</span>
+            <span class="cat-count">42 eventos</span>
           </div>
           <table>
             <thead>
@@ -1088,12 +2437,22 @@
             <tbody>
               
         <tr>
-          <td class="mono nowrap">Lun 14 09:00</td>
-          <td class="bold">CH</td>
-          <td class="nowrap"><span style="color:#d97706;font-weight:600;">★★☆</span></td>
-          <td style="font-weight:500;">Confianza del consumidor de la SECO (Nov)</td>
-          <td class="mono right">-40</td>
-          <td class="mono right muted">-43</td>
+          <td class="mono nowrap">Lun 14 14:30</td>
+          <td class="bold">CA</td>
+          <td class="nowrap"><span style="color:#64748b;">★☆☆</span></td>
+          <td style="font-weight:500;">Ventas del sector manufacturero (Mensual) (Oct)</td>
+          <td class="mono right">2,0%</td>
+          <td class="mono right muted">0,0%</td>
+        </tr>
+        
+
+        <tr>
+          <td class="mono nowrap">Mar 15 00:30</td>
+          <td class="bold">AU</td>
+          <td class="nowrap"><span style="color:#64748b;">★☆☆</span></td>
+          <td style="font-weight:500;">Confianza del consumidor Westpac (Dic)</td>
+          <td class="mono right">-</td>
+          <td class="mono right muted">-2,7%</td>
         </tr>
         
 
@@ -1104,6 +2463,26 @@
           <td style="font-weight:500;">Tasa de desempleo de China (Nov)</td>
           <td class="mono right">5,1%</td>
           <td class="mono right muted">5,1%</td>
+        </tr>
+        
+
+        <tr>
+          <td class="mono nowrap">Mar 15 03:00</td>
+          <td class="bold">CN</td>
+          <td class="nowrap"><span style="color:#64748b;">★☆☆</span></td>
+          <td style="font-weight:500;">Ventas minoristas chinas YTD (Anual) (Nov)</td>
+          <td class="mono right">-</td>
+          <td class="mono right muted">1,04%</td>
+        </tr>
+        
+
+        <tr>
+          <td class="mono nowrap">Mar 15 03:00</td>
+          <td class="bold">CN</td>
+          <td class="nowrap"><span style="color:#64748b;">★☆☆</span></td>
+          <td style="font-weight:500;">Ventas minoristas (Anual) (Nov)</td>
+          <td class="mono right">0,8%</td>
+          <td class="mono right muted">0,4%</td>
         </tr>
         
 
@@ -1148,6 +2527,16 @@
         
 
         <tr>
+          <td class="mono nowrap">Mar 15 08:00</td>
+          <td class="bold">UK</td>
+          <td class="nowrap"><span style="color:#64748b;">★☆☆</span></td>
+          <td style="font-weight:500;">Ingresos medios de los trabajadores excluyendo primas (Oct)</td>
+          <td class="mono right">-</td>
+          <td class="mono right muted">3,5%</td>
+        </tr>
+        
+
+        <tr>
           <td class="mono nowrap">Mar 15 14:15</td>
           <td class="bold">US</td>
           <td class="nowrap"><span style="color:#d97706;font-weight:600;">★★☆</span></td>
@@ -1168,12 +2557,52 @@
         
 
         <tr>
+          <td class="mono nowrap">Mar 15 14:55</td>
+          <td class="bold">US</td>
+          <td class="nowrap"><span style="color:#64748b;">★☆☆</span></td>
+          <td style="font-weight:500;">Índice Redbook de ventas minoristas (Anual)</td>
+          <td class="mono right">-</td>
+          <td class="mono right muted">9,6%</td>
+        </tr>
+        
+
+        <tr>
           <td class="mono nowrap">Mar 15 21:00</td>
           <td class="bold">NZ</td>
           <td class="nowrap"><span style="color:#d97706;font-weight:600;">★★☆</span></td>
           <td style="font-weight:500;">Índice de confianza del consumidor de Westpac</td>
           <td class="mono right">-</td>
           <td class="mono right muted">89,5</td>
+        </tr>
+        
+
+        <tr>
+          <td class="mono nowrap">Mié 16 13:00</td>
+          <td class="bold">US</td>
+          <td class="nowrap"><span style="color:#64748b;">★☆☆</span></td>
+          <td style="font-weight:500;">Indice de solicitudes de hipoteca del MBA (Semanal)</td>
+          <td class="mono right">-</td>
+          <td class="mono right muted">-0,8%</td>
+        </tr>
+        
+
+        <tr>
+          <td class="mono nowrap">Mié 16 13:00</td>
+          <td class="bold">US</td>
+          <td class="nowrap"><span style="color:#64748b;">★☆☆</span></td>
+          <td style="font-weight:500;">Índice del mercado hipotecario</td>
+          <td class="mono right">-</td>
+          <td class="mono right muted">202,8</td>
+        </tr>
+        
+
+        <tr>
+          <td class="mono nowrap">Mié 16 13:00</td>
+          <td class="bold">US</td>
+          <td class="nowrap"><span style="color:#64748b;">★☆☆</span></td>
+          <td style="font-weight:500;">Índice de refinanciación de hipotecas</td>
+          <td class="mono right">-</td>
+          <td class="mono right muted">505,4</td>
         </tr>
         
 
@@ -1198,12 +2627,232 @@
         
 
         <tr>
+          <td class="mono nowrap">Mié 16 14:30</td>
+          <td class="bold">US</td>
+          <td class="nowrap"><span style="color:#64748b;">★☆☆</span></td>
+          <td style="font-weight:500;">Ventas minoristas (Anual) (Nov)</td>
+          <td class="mono right">-</td>
+          <td class="mono right muted">6,82%</td>
+        </tr>
+        
+
+        <tr>
+          <td class="mono nowrap">Mié 16 14:30</td>
+          <td class="bold">US</td>
+          <td class="nowrap"><span style="color:#64748b;">★☆☆</span></td>
+          <td style="font-weight:500;">Ventas minoristas excluidos gas/automóvil (Mensual) (Nov)</td>
+          <td class="mono right">-</td>
+          <td class="mono right muted">0,5%</td>
+        </tr>
+        
+
+        <tr>
+          <td class="mono nowrap">Jue 17 01:30</td>
+          <td class="bold">AU</td>
+          <td class="nowrap"><span style="color:#d97706;font-weight:600;">★★☆</span></td>
+          <td style="font-weight:500;">Tasa de desempleo (Nov)</td>
+          <td class="mono right">4,9%</td>
+          <td class="mono right muted">4,9%</td>
+        </tr>
+        
+
+        <tr>
+          <td class="mono nowrap">Jue 17 01:30</td>
+          <td class="bold">AU</td>
+          <td class="nowrap"><span style="color:#d97706;font-weight:600;">★★☆</span></td>
+          <td style="font-weight:500;">Cambio del empleo (Nov)</td>
+          <td class="mono right">20,5K</td>
+          <td class="mono right muted">-43,5K</td>
+        </tr>
+        
+
+        <tr>
+          <td class="mono nowrap">Jue 17 01:30</td>
+          <td class="bold">AU</td>
+          <td class="nowrap"><span style="color:#64748b;">★☆☆</span></td>
+          <td style="font-weight:500;">Evolución del número de empleos a tiempo completo (Nov)</td>
+          <td class="mono right">-</td>
+          <td class="mono right muted">-2,9K</td>
+        </tr>
+        
+
+        <tr>
+          <td class="mono nowrap">Jue 17 01:30</td>
+          <td class="bold">AU</td>
+          <td class="nowrap"><span style="color:#64748b;">★☆☆</span></td>
+          <td style="font-weight:500;">Tasa de participación (Nov)</td>
+          <td class="mono right">-</td>
+          <td class="mono right muted">66,6%</td>
+        </tr>
+        
+
+        <tr>
+          <td class="mono nowrap">Jue 17 11:00</td>
+          <td class="bold">EU</td>
+          <td class="nowrap"><span style="color:#64748b;">★☆☆</span></td>
+          <td style="font-weight:500;">Salarios en la zona euro (Anual) (3T)</td>
+          <td class="mono right">-</td>
+          <td class="mono right muted">3,00%</td>
+        </tr>
+        
+
+        <tr>
+          <td class="mono nowrap">Jue 17 11:00</td>
+          <td class="bold">EU</td>
+          <td class="nowrap"><span style="color:#64748b;">★☆☆</span></td>
+          <td style="font-weight:500;">Índice de costes laborales en la zona euro (Anual) (3T)</td>
+          <td class="mono right">-</td>
+          <td class="mono right muted">3,10%</td>
+        </tr>
+        
+
+        <tr class="row-high">
           <td class="mono nowrap">Jue 17 14:30</td>
           <td class="bold">US</td>
-          <td class="nowrap"><span style="color:#d97706;font-weight:600;">★★☆</span></td>
-          <td style="font-weight:500;">Peticiones semanales de subsidio por desempleo EE. UU.</td>
+          <td class="nowrap"><span style="color:#b91c1c;font-weight:800;">★★★</span></td>
+          <td style="font-weight:500;">Nuevas peticiones de subsidio por desempleo</td>
+          <td class="mono right">195K</td>
+          <td class="mono right muted">193K</td>
+        </tr>
+        
+
+        <tr>
+          <td class="mono nowrap">Jue 17 14:30</td>
+          <td class="bold">US</td>
+          <td class="nowrap"><span style="color:#64748b;">★☆☆</span></td>
+          <td style="font-weight:500;">Renovaciones de los subsidios por desempleo</td>
           <td class="mono right">-</td>
-          <td class="mono right muted">-</td>
+          <td class="mono right muted">1.661K</td>
+        </tr>
+        
+
+        <tr>
+          <td class="mono nowrap">Jue 17 14:30</td>
+          <td class="bold">US</td>
+          <td class="nowrap"><span style="color:#64748b;">★☆☆</span></td>
+          <td style="font-weight:500;">Solicitudes de desempleo, promedio de 4 semanas</td>
+          <td class="mono right">-</td>
+          <td class="mono right muted">191,75K</td>
+        </tr>
+        
+
+        <tr>
+          <td class="mono nowrap">Vie 18 01:01</td>
+          <td class="bold">UK</td>
+          <td class="nowrap"><span style="color:#d97706;font-weight:600;">★★☆</span></td>
+          <td style="font-weight:500;">Índice GfK de confianza del consumidor (Dic)</td>
+          <td class="mono right">-21</td>
+          <td class="mono right muted">-22</td>
+        </tr>
+        
+
+        <tr>
+          <td class="mono nowrap">Vie 18 08:00</td>
+          <td class="bold">UK</td>
+          <td class="nowrap"><span style="color:#64748b;">★☆☆</span></td>
+          <td style="font-weight:500;">Ventas minoristas subyacentes (Anual) (Nov)</td>
+          <td class="mono right">-</td>
+          <td class="mono right muted">2,5%</td>
+        </tr>
+        
+
+        <tr>
+          <td class="mono nowrap">Vie 18 08:00</td>
+          <td class="bold">UK</td>
+          <td class="nowrap"><span style="color:#64748b;">★☆☆</span></td>
+          <td style="font-weight:500;">Ventas minoristas subyacentes (Mensual) (Nov)</td>
+          <td class="mono right">-</td>
+          <td class="mono right muted">0,9%</td>
+        </tr>
+        
+
+        <tr>
+          <td class="mono nowrap">Vie 18 08:00</td>
+          <td class="bold">UK</td>
+          <td class="nowrap"><span style="color:#64748b;">★☆☆</span></td>
+          <td style="font-weight:500;">Ventas minoristas (Anual) (Nov)</td>
+          <td class="mono right">2,4%</td>
+          <td class="mono right muted">2,3%</td>
+        </tr>
+        
+
+        <tr class="row-high">
+          <td class="mono nowrap">Vie 18 08:00</td>
+          <td class="bold">UK</td>
+          <td class="nowrap"><span style="color:#b91c1c;font-weight:800;">★★★</span></td>
+          <td style="font-weight:500;">Ventas minoristas (Mensual) (Nov)</td>
+          <td class="mono right">-0,2%</td>
+          <td class="mono right muted">0,7%</td>
+        </tr>
+        
+
+        <tr>
+          <td class="mono nowrap">Vie 18 08:00</td>
+          <td class="bold">DE</td>
+          <td class="nowrap"><span style="color:#d97706;font-weight:600;">★★☆</span></td>
+          <td style="font-weight:500;">Índice Gfk de clima de consumo en Alemania (Ene)</td>
+          <td class="mono right">-29,7</td>
+          <td class="mono right muted">-30,2</td>
+        </tr>
+        
+
+        <tr>
+          <td class="mono nowrap">Vie 18 14:30</td>
+          <td class="bold">CA</td>
+          <td class="nowrap"><span style="color:#64748b;">★☆☆</span></td>
+          <td style="font-weight:500;">Ventas minoristas subyacentes (Mensual) (Oct)</td>
+          <td class="mono right">-1,1%</td>
+          <td class="mono right muted">1,0%</td>
+        </tr>
+        
+
+        <tr>
+          <td class="mono nowrap">Vie 18 14:30</td>
+          <td class="bold">CA</td>
+          <td class="nowrap"><span style="color:#d97706;font-weight:600;">★★☆</span></td>
+          <td style="font-weight:500;">Ventas minoristas (Mensual) (Oct)</td>
+          <td class="mono right">-1,2%</td>
+          <td class="mono right muted">0,8%</td>
+        </tr>
+        
+
+        <tr>
+          <td class="mono nowrap">Vie 18 14:30</td>
+          <td class="bold">CA</td>
+          <td class="nowrap"><span style="color:#d97706;font-weight:600;">★★☆</span></td>
+          <td style="font-weight:500;">Ventas minoristas (Mensual) (Oct)</td>
+          <td class="mono right">-</td>
+          <td class="mono right muted">0,8%</td>
+        </tr>
+        
+
+        <tr>
+          <td class="mono nowrap">Vie 18 16:00</td>
+          <td class="bold">US</td>
+          <td class="nowrap"><span style="color:#d97706;font-weight:600;">★★☆</span></td>
+          <td style="font-weight:500;">Confianza del consumidor de la Universidad de Michigan (Dic)</td>
+          <td class="mono right">55,7</td>
+          <td class="mono right muted">55,7</td>
+        </tr>
+        
+
+        <tr>
+          <td class="mono nowrap">Vie 18 16:00</td>
+          <td class="bold">US</td>
+          <td class="nowrap"><span style="color:#64748b;">★☆☆</span></td>
+          <td style="font-weight:500;">Expectativas del consumidor de la Universidad de Michigan (Dic)</td>
+          <td class="mono right">58,8</td>
+          <td class="mono right muted">58,8</td>
+        </tr>
+        
+
+        <tr>
+          <td class="mono nowrap">Vie 18 16:00</td>
+          <td class="bold">US</td>
+          <td class="nowrap"><span style="color:#64748b;">★☆☆</span></td>
+          <td style="font-weight:500;">Condiciones actuales de la Universidad de Michigan (Dic)</td>
+          <td class="mono right">50,8</td>
+          <td class="mono right muted">50,8</td>
         </tr>
         
             </tbody>
@@ -1213,8 +2862,8 @@
 
         <div class="cat-block">
           <div class="cat-header">
-            <span>5. Comercio Exterior, Flujos y Crédito</span>
-            <span class="cat-count">10 eventos</span>
+            <span>5. Comercio Exterior, Flujos de Capital y Crédito</span>
+            <span class="cat-count">39 eventos</span>
           </div>
           <table>
             <thead>
@@ -1233,9 +2882,39 @@
           <td class="mono nowrap">Lun 14 13:00</td>
           <td class="bold">CN</td>
           <td class="nowrap"><span style="color:#d97706;font-weight:600;">★★☆</span></td>
-          <td style="font-weight:500;">Nuevos préstamos en China (Nov) [220,0B CNY/yuanes]</td>
+          <td style="font-weight:500;">Nuevos préstamos en China (Nov) [CNY]</td>
           <td class="mono right">220,0B</td>
           <td class="mono right muted">-100,0B</td>
+        </tr>
+        
+
+        <tr>
+          <td class="mono nowrap">Lun 14 13:00</td>
+          <td class="bold">CN</td>
+          <td class="nowrap"><span style="color:#d97706;font-weight:600;">★★☆</span></td>
+          <td style="font-weight:500;">Masa monetaria M2 (Anual) (Nov)</td>
+          <td class="mono right">7,1%</td>
+          <td class="mono right muted">7,1%</td>
+        </tr>
+        
+
+        <tr>
+          <td class="mono nowrap">Lun 14 13:00</td>
+          <td class="bold">CN</td>
+          <td class="nowrap"><span style="color:#64748b;">★☆☆</span></td>
+          <td style="font-weight:500;">Evolución de los préstamos pendientes de pago (Anual) (Nov)</td>
+          <td class="mono right">4,6%</td>
+          <td class="mono right muted">4,7%</td>
+        </tr>
+        
+
+        <tr>
+          <td class="mono nowrap">Lun 14 13:00</td>
+          <td class="bold">CN</td>
+          <td class="nowrap"><span style="color:#d97706;font-weight:600;">★★☆</span></td>
+          <td style="font-weight:500;">Financiación social total de China (Nov)</td>
+          <td class="mono right">1.925,0B</td>
+          <td class="mono right muted">1.150,0B</td>
         </tr>
         
 
@@ -1256,6 +2935,26 @@
           <td style="font-weight:500;">Cuenta corriente (Trimestral) (3T)</td>
           <td class="mono right">-</td>
           <td class="mono right muted">-1,67B</td>
+        </tr>
+        
+
+        <tr>
+          <td class="mono nowrap">Mar 15 12:00</td>
+          <td class="bold">EU</td>
+          <td class="nowrap"><span style="color:#64748b;">★☆☆</span></td>
+          <td style="font-weight:500;">Total de activos de reserva (Nov)</td>
+          <td class="mono right">-</td>
+          <td class="mono right muted">1.762,49B</td>
+        </tr>
+        
+
+        <tr>
+          <td class="mono nowrap">Mar 15 22:00</td>
+          <td class="bold">US</td>
+          <td class="nowrap"><span style="color:#64748b;">★☆☆</span></td>
+          <td style="font-weight:500;">Compra de deuda pública a largo plazo por extranjeros (Oct)</td>
+          <td class="mono right">-</td>
+          <td class="mono right muted">80,80B</td>
         </tr>
         
 
@@ -1300,12 +2999,42 @@
         
 
         <tr>
+          <td class="mono nowrap">Mié 16 00:50</td>
+          <td class="bold">JP</td>
+          <td class="nowrap"><span style="color:#64748b;">★☆☆</span></td>
+          <td style="font-weight:500;">Importaciones (Anual) (Nov)</td>
+          <td class="mono right">25,7%</td>
+          <td class="mono right muted">21,6%</td>
+        </tr>
+        
+
+        <tr>
+          <td class="mono nowrap">Mié 16 03:00</td>
+          <td class="bold">NZ</td>
+          <td class="nowrap"><span style="color:#64748b;">★☆☆</span></td>
+          <td style="font-weight:500;">Índice RBNZ de deuda pública en manos de no residentes (Nov)</td>
+          <td class="mono right">-</td>
+          <td class="mono right muted">55,30%</td>
+        </tr>
+        
+
+        <tr>
           <td class="mono nowrap">Mié 16 11:00</td>
           <td class="bold">EU</td>
           <td class="nowrap"><span style="color:#d97706;font-weight:600;">★★☆</span></td>
           <td style="font-weight:500;">Balanza comercial de la zona euro (Oct)</td>
           <td class="mono right">-5,2B</td>
           <td class="mono right muted">-10,3B</td>
+        </tr>
+        
+
+        <tr>
+          <td class="mono nowrap">Mié 16 13:00</td>
+          <td class="bold">US</td>
+          <td class="nowrap"><span style="color:#64748b;">★☆☆</span></td>
+          <td style="font-weight:500;">Índice de compras de la MBA</td>
+          <td class="mono right">-</td>
+          <td class="mono right muted">149,0</td>
         </tr>
         
 
@@ -1320,10 +3049,220 @@
         
 
         <tr>
+          <td class="mono nowrap">Mié 16 16:00</td>
+          <td class="bold">US</td>
+          <td class="nowrap"><span style="color:#d97706;font-weight:600;">★★☆</span></td>
+          <td style="font-weight:500;">Inventarios de los minoristas exc. automóviles (Oct)</td>
+          <td class="mono right">0,6%</td>
+          <td class="mono right muted">0,6%</td>
+        </tr>
+        
+
+        <tr>
+          <td class="mono nowrap">Mié 16 16:00</td>
+          <td class="bold">US</td>
+          <td class="nowrap"><span style="color:#d97706;font-weight:600;">★★☆</span></td>
+          <td style="font-weight:500;">Inventarios de negocios (Mensual) (Oct)</td>
+          <td class="mono right">-</td>
+          <td class="mono right muted">0,5%</td>
+        </tr>
+        
+
+        <tr>
+          <td class="mono nowrap">Mié 16 16:00</td>
+          <td class="bold">US</td>
+          <td class="nowrap"><span style="color:#64748b;">★☆☆</span></td>
+          <td style="font-weight:500;">Índice del mercado inmobiliario del NAHB (Dic)</td>
+          <td class="mono right">25</td>
+          <td class="mono right muted">25</td>
+        </tr>
+        
+
+        <tr>
+          <td class="mono nowrap">Jue 17 00:50</td>
+          <td class="bold">JP</td>
+          <td class="nowrap"><span style="color:#64748b;">★☆☆</span></td>
+          <td style="font-weight:500;">Compras de bonos extranjeros</td>
+          <td class="mono right">-</td>
+          <td class="mono right muted">-789,6B</td>
+        </tr>
+        
+
+        <tr>
+          <td class="mono nowrap">Jue 17 00:50</td>
+          <td class="bold">JP</td>
+          <td class="nowrap"><span style="color:#64748b;">★☆☆</span></td>
+          <td style="font-weight:500;">Inversión extranjera en acciones japonesas</td>
+          <td class="mono right">-</td>
+          <td class="mono right muted">-260,8B</td>
+        </tr>
+        
+
+        <tr>
+          <td class="mono nowrap">Jue 17 01:30</td>
+          <td class="bold">AU</td>
+          <td class="nowrap"><span style="color:#64748b;">★☆☆</span></td>
+          <td style="font-weight:500;">Total de activos de reserva (Nov)</td>
+          <td class="mono right">-</td>
+          <td class="mono right muted">117.418,0B</td>
+        </tr>
+        
+
+        <tr>
+          <td class="mono nowrap">Jue 17 08:00</td>
+          <td class="bold">CH</td>
+          <td class="nowrap"><span style="color:#64748b;">★☆☆</span></td>
+          <td style="font-weight:500;">Balanza comercial (Nov)</td>
+          <td class="mono right">-</td>
+          <td class="mono right muted">4,089B</td>
+        </tr>
+        
+
+        <tr>
+          <td class="mono nowrap">Jue 17 14:30</td>
+          <td class="bold">CA</td>
+          <td class="nowrap"><span style="color:#64748b;">★☆☆</span></td>
+          <td style="font-weight:500;">Inversión en activos extranjeros (Oct)</td>
+          <td class="mono right">-</td>
+          <td class="mono right muted">19,46B</td>
+        </tr>
+        
+
+        <tr>
+          <td class="mono nowrap">Jue 17 14:30</td>
+          <td class="bold">CA</td>
+          <td class="nowrap"><span style="color:#64748b;">★☆☆</span></td>
+          <td style="font-weight:500;">Índice de precios de las materias primas (Anual) (Nov)</td>
+          <td class="mono right">-</td>
+          <td class="mono right muted">23,5%</td>
+        </tr>
+        
+
+        <tr>
+          <td class="mono nowrap">Jue 17 14:30</td>
+          <td class="bold">CA</td>
+          <td class="nowrap"><span style="color:#64748b;">★☆☆</span></td>
+          <td style="font-weight:500;">Índice de precios del productor industrial (Anual) (Nov)</td>
+          <td class="mono right">-</td>
+          <td class="mono right muted">12,6%</td>
+        </tr>
+        
+
+        <tr>
+          <td class="mono nowrap">Jue 17 14:30</td>
+          <td class="bold">CA</td>
+          <td class="nowrap"><span style="color:#64748b;">★☆☆</span></td>
+          <td style="font-weight:500;">Compras de bonos extranjeros por canadienses (Oct)</td>
+          <td class="mono right">-</td>
+          <td class="mono right muted">13,480B</td>
+        </tr>
+        
+
+        <tr>
+          <td class="mono nowrap">Jue 17 14:30</td>
+          <td class="bold">CA</td>
+          <td class="nowrap"><span style="color:#64748b;">★☆☆</span></td>
+          <td style="font-weight:500;">Índice de precios del productor industrial (Mensual) (Nov)</td>
+          <td class="mono right">-0,2%</td>
+          <td class="mono right muted">0,3%</td>
+        </tr>
+        
+
+        <tr>
+          <td class="mono nowrap">Jue 17 22:45</td>
+          <td class="bold">NZ</td>
+          <td class="nowrap"><span style="color:#64748b;">★☆☆</span></td>
+          <td style="font-weight:500;">Balanza comercial (Anual) (Nov)</td>
+          <td class="mono right">-</td>
+          <td class="mono right muted">-7.520M</td>
+        </tr>
+        
+
+        <tr>
+          <td class="mono nowrap">Jue 17 22:45</td>
+          <td class="bold">NZ</td>
+          <td class="nowrap"><span style="color:#64748b;">★☆☆</span></td>
+          <td style="font-weight:500;">Balanza comercial (Mensual) (Nov)</td>
+          <td class="mono right">-1.630M</td>
+          <td class="mono right muted">-2.772M</td>
+        </tr>
+        
+
+        <tr>
+          <td class="mono nowrap">Jue 17 22:45</td>
+          <td class="bold">NZ</td>
+          <td class="nowrap"><span style="color:#64748b;">★☆☆</span></td>
+          <td style="font-weight:500;">Exportaciones (Nov)</td>
+          <td class="mono right">-</td>
+          <td class="mono right muted">6,95B</td>
+        </tr>
+        
+
+        <tr>
+          <td class="mono nowrap">Jue 17 22:45</td>
+          <td class="bold">NZ</td>
+          <td class="nowrap"><span style="color:#64748b;">★☆☆</span></td>
+          <td style="font-weight:500;">Importaciones (Nov)</td>
+          <td class="mono right">-</td>
+          <td class="mono right muted">9,72B</td>
+        </tr>
+        
+
+        <tr>
+          <td class="mono nowrap">Vie 18 10:00</td>
+          <td class="bold">EU</td>
+          <td class="nowrap"><span style="color:#d97706;font-weight:600;">★★☆</span></td>
+          <td style="font-weight:500;">Cuenta corriente en la zona euro (Oct)</td>
+          <td class="mono right">10,2B</td>
+          <td class="mono right muted">12,5B</td>
+        </tr>
+        
+
+        <tr>
+          <td class="mono nowrap">Vie 18 10:00</td>
+          <td class="bold">EU</td>
+          <td class="nowrap"><span style="color:#d97706;font-weight:600;">★★☆</span></td>
+          <td style="font-weight:500;">Cuenta corriente (no ajustada estacionalmente) en la zona euro (Oct)</td>
+          <td class="mono right">-</td>
+          <td class="mono right muted">27,5B</td>
+        </tr>
+        
+
+        <tr>
           <td class="mono nowrap">Vie 18 14:30</td>
           <td class="bold">US</td>
           <td class="nowrap"><span style="color:#d97706;font-weight:600;">★★☆</span></td>
-          <td style="font-weight:500;">Transacciones internacionales de EE. UU. (3T)</td>
+          <td style="font-weight:500;">Cuenta corriente (3T)</td>
+          <td class="mono right">-324,0B</td>
+          <td class="mono right muted">-246,0B</td>
+        </tr>
+        
+
+        <tr>
+          <td class="mono nowrap">Lun 14 &gt;22:00</td>
+          <td class="bold">US</td>
+          <td class="nowrap"><span style="color:#d97706;font-weight:600;">★★☆</span></td>
+          <td style="font-weight:500;">Resultados corporativos Oracle (AMC - termómetro IA)</td>
+          <td class="mono right">-</td>
+          <td class="mono right muted">-</td>
+        </tr>
+        
+
+        <tr>
+          <td class="mono nowrap">Jue 17 &gt;22:00</td>
+          <td class="bold">US</td>
+          <td class="nowrap"><span style="color:#d97706;font-weight:600;">★★☆</span></td>
+          <td style="font-weight:500;">Resultados corporativos Micron (AMC - termómetro IA/chips)</td>
+          <td class="mono right">-</td>
+          <td class="mono right muted">-</td>
+        </tr>
+        
+
+        <tr class="row-high">
+          <td class="mono nowrap">Vie 18 12:00-22:00</td>
+          <td class="bold">US/EU</td>
+          <td class="nowrap"><span style="color:#b91c1c;font-weight:800;">★★★</span></td>
+          <td style="font-weight:500;">Quadruple Witching (Vencimiento trimestral: 12-13h EU / 15:30 y 22h US)</td>
           <td class="mono right">-</td>
           <td class="mono right muted">-</td>
         </tr>
@@ -1335,8 +3274,8 @@
 
         <div class="cat-block">
           <div class="cat-header">
-            <span>6. Energía y Petróleo</span>
-            <span class="cat-count">5 eventos</span>
+            <span>6. Energía y Materias Primas</span>
+            <span class="cat-count">21 eventos</span>
           </div>
           <table>
             <thead>
@@ -1362,12 +3301,52 @@
         
 
         <tr>
+          <td class="mono nowrap">Mar 15 03:00</td>
+          <td class="bold">CN</td>
+          <td class="nowrap"><span style="color:#d97706;font-weight:600;">★★☆</span></td>
+          <td style="font-weight:500;">Gasto en capital fijo (Anual) (Nov)</td>
+          <td class="mono right">-8,3%</td>
+          <td class="mono right muted">-8,1%</td>
+        </tr>
+        
+
+        <tr>
+          <td class="mono nowrap">Mar 15 13:00</td>
+          <td class="bold">NZ</td>
+          <td class="nowrap"><span style="color:#64748b;">★☆☆</span></td>
+          <td style="font-weight:500;">Índice de precios del GlobalDairyTrade</td>
+          <td class="mono right">-</td>
+          <td class="mono right muted">-3,6%</td>
+        </tr>
+        
+
+        <tr>
           <td class="mono nowrap">Mar 15 22:00</td>
           <td class="bold">US</td>
           <td class="nowrap"><span style="color:#d97706;font-weight:600;">★★☆</span></td>
           <td style="font-weight:500;">Flujos de capital en productos a largo plazo (Oct)</td>
           <td class="mono right">-</td>
           <td class="mono right muted">155,3B</td>
+        </tr>
+        
+
+        <tr>
+          <td class="mono nowrap">Mar 15 22:00</td>
+          <td class="bold">US</td>
+          <td class="nowrap"><span style="color:#64748b;">★☆☆</span></td>
+          <td style="font-weight:500;">Flujos de capital en productos a largo plazo, incluidos swaps (Oct)</td>
+          <td class="mono right">-</td>
+          <td class="mono right muted">155,30B</td>
+        </tr>
+        
+
+        <tr>
+          <td class="mono nowrap">Mar 15 22:00</td>
+          <td class="bold">US</td>
+          <td class="nowrap"><span style="color:#64748b;">★☆☆</span></td>
+          <td style="font-weight:500;">Flujo total de capital neto (Oct)</td>
+          <td class="mono right">-</td>
+          <td class="mono right muted">261,00B</td>
         </tr>
         
 
@@ -1400,6 +3379,126 @@
           <td class="mono right muted">-0,530M</td>
         </tr>
         
+
+        <tr>
+          <td class="mono nowrap">Mié 16 16:30</td>
+          <td class="bold">US</td>
+          <td class="nowrap"><span style="color:#64748b;">★☆☆</span></td>
+          <td style="font-weight:500;">Inventarios de gasolina de la AIE</td>
+          <td class="mono right">-</td>
+          <td class="mono right muted">4,420M</td>
+        </tr>
+        
+
+        <tr>
+          <td class="mono nowrap">Mié 16 16:30</td>
+          <td class="bold">US</td>
+          <td class="nowrap"><span style="color:#64748b;">★☆☆</span></td>
+          <td style="font-weight:500;">Inventarios de destilados de la AIE</td>
+          <td class="mono right">-</td>
+          <td class="mono right muted">5,890M</td>
+        </tr>
+        
+
+        <tr>
+          <td class="mono nowrap">Mié 16 16:30</td>
+          <td class="bold">US</td>
+          <td class="nowrap"><span style="color:#64748b;">★☆☆</span></td>
+          <td style="font-weight:500;">Índice de utilización semanal de refinerías de la AIE (Semanal)</td>
+          <td class="mono right">-</td>
+          <td class="mono right muted">-0,1%</td>
+        </tr>
+        
+
+        <tr>
+          <td class="mono nowrap">Mié 16 16:30</td>
+          <td class="bold">US</td>
+          <td class="nowrap"><span style="color:#64748b;">★☆☆</span></td>
+          <td style="font-weight:500;">Importaciones de crudo</td>
+          <td class="mono right">-</td>
+          <td class="mono right muted">0,920M</td>
+        </tr>
+        
+
+        <tr>
+          <td class="mono nowrap">Mié 16 16:30</td>
+          <td class="bold">US</td>
+          <td class="nowrap"><span style="color:#64748b;">★☆☆</span></td>
+          <td style="font-weight:500;">Datos de la AIE sobre el rendimiento de las refinerías de crudo (Semanal)</td>
+          <td class="mono right">-</td>
+          <td class="mono right muted">0,037M</td>
+        </tr>
+        
+
+        <tr>
+          <td class="mono nowrap">Mié 16 16:30</td>
+          <td class="bold">US</td>
+          <td class="nowrap"><span style="color:#64748b;">★☆☆</span></td>
+          <td style="font-weight:500;">Inventarios de combustible para calefacción</td>
+          <td class="mono right">-</td>
+          <td class="mono right muted">-0,938M</td>
+        </tr>
+        
+
+        <tr>
+          <td class="mono nowrap">Mié 16 16:30</td>
+          <td class="bold">US</td>
+          <td class="nowrap"><span style="color:#64748b;">★☆☆</span></td>
+          <td style="font-weight:500;">Producción de destilados</td>
+          <td class="mono right">-</td>
+          <td class="mono right muted">-0,059M</td>
+        </tr>
+        
+
+        <tr>
+          <td class="mono nowrap">Mié 16 16:30</td>
+          <td class="bold">US</td>
+          <td class="nowrap"><span style="color:#64748b;">★☆☆</span></td>
+          <td style="font-weight:500;">Producción de gasolina</td>
+          <td class="mono right">-</td>
+          <td class="mono right muted">-0,286M</td>
+        </tr>
+        
+
+        <tr>
+          <td class="mono nowrap">Jue 17 14:30</td>
+          <td class="bold">US</td>
+          <td class="nowrap"><span style="color:#64748b;">★☆☆</span></td>
+          <td style="font-weight:500;">Índice de inversión en bienes de capital de la Fed de Filadelfia (Dic)</td>
+          <td class="mono right">-</td>
+          <td class="mono right muted">18,90</td>
+        </tr>
+        
+
+        <tr>
+          <td class="mono nowrap">Jue 17 16:30</td>
+          <td class="bold">US</td>
+          <td class="nowrap"><span style="color:#d97706;font-weight:600;">★★☆</span></td>
+          <td style="font-weight:500;">Reservas de gas natural</td>
+          <td class="mono right">-</td>
+          <td class="mono right muted">-23B</td>
+        </tr>
+        
+
+        <tr>
+          <td class="mono nowrap">Vie 18 19:00</td>
+          <td class="bold">US</td>
+          <td class="nowrap"><span style="color:#d97706;font-weight:600;">★★☆</span></td>
+          <td style="font-weight:500;">Número de plataformas petrolíferas, Baker Hughes</td>
+          <td class="mono right">-</td>
+          <td class="mono right muted">472</td>
+        </tr>
+        
+
+        <tr>
+          <td class="mono nowrap">Vie 18 19:00</td>
+          <td class="bold">US</td>
+          <td class="nowrap"><span style="color:#d97706;font-weight:600;">★★☆</span></td>
+          <td style="font-weight:500;">Recuento de yacimientos activos en EE.UU. de Baker Hughes</td>
+          <td class="mono right">-</td>
+          <td class="mono right muted">608</td>
+        </tr>
+        
             </tbody>
           </table>
         </div>
@@ -1407,8 +3506,8 @@
 
         <div class="cat-block">
           <div class="cat-header">
-            <span>7. Mercados, Inventarios y Vencimientos</span>
-            <span class="cat-count">4 eventos</span>
+            <span>7. Subastas de Deuda Pública</span>
+            <span class="cat-count">8 eventos</span>
           </div>
           <table>
             <thead>
@@ -1424,42 +3523,82 @@
             <tbody>
               
         <tr>
-          <td class="mono nowrap">Mié 16 16:00</td>
+          <td class="mono nowrap">Lun 14 17:30</td>
           <td class="bold">US</td>
           <td class="nowrap"><span style="color:#d97706;font-weight:600;">★★☆</span></td>
-          <td style="font-weight:500;">Inventarios de los minoristas exc. automóviles (Oct)</td>
-          <td class="mono right">0,6%</td>
-          <td class="mono right muted">0,6%</td>
+          <td style="font-weight:500;">Subasta de deuda pública a 3 meses (T-Bill)</td>
+          <td class="mono right">4,211%</td>
+          <td class="mono right muted">4,255%</td>
         </tr>
         
 
         <tr>
-          <td class="mono nowrap">Mié 16 16:00</td>
+          <td class="mono nowrap">Lun 14 17:30</td>
           <td class="bold">US</td>
           <td class="nowrap"><span style="color:#d97706;font-weight:600;">★★☆</span></td>
-          <td style="font-weight:500;">Inventarios de negocios (Mensual) (Oct)</td>
+          <td style="font-weight:500;">Subasta de deuda a 6 meses (T-Bill)</td>
           <td class="mono right">-</td>
-          <td class="mono right muted">0,5%</td>
+          <td class="mono right muted">4,390%</td>
         </tr>
         
 
         <tr>
-          <td class="mono nowrap">Jue 17 &gt;22:00</td>
-          <td class="bold">US</td>
+          <td class="mono nowrap">Mar 15 13:00</td>
+          <td class="bold">NZ</td>
           <td class="nowrap"><span style="color:#d97706;font-weight:600;">★★☆</span></td>
-          <td style="font-weight:500;">Resultados corporativos Micron (AMC - termómetro IA/chips)</td>
+          <td style="font-weight:500;">Subastas de lácteos</td>
           <td class="mono right">-</td>
-          <td class="mono right muted">-</td>
+          <td class="mono right muted">4.020,0</td>
         </tr>
         
 
-        <tr class="row-high">
-          <td class="mono nowrap">Vie 18 12:00-22:00</td>
-          <td class="bold">US/EU</td>
-          <td class="nowrap"><span style="color:#b91c1c;font-weight:800;">★★★</span></td>
-          <td style="font-weight:500;">Quadruple Witching (Vencimiento trimestral: 12-13h EU / 15:30 y 22h US)</td>
+        <tr>
+          <td class="mono nowrap">Jue 17 10:40</td>
+          <td class="bold">ES</td>
+          <td class="nowrap"><span style="color:#d97706;font-weight:600;">★★☆</span></td>
+          <td style="font-weight:500;">Subasta de bonos españoles a 3 años</td>
           <td class="mono right">-</td>
-          <td class="mono right muted">-</td>
+          <td class="mono right muted">3,091%</td>
+        </tr>
+        
+
+        <tr>
+          <td class="mono nowrap">Jue 17 10:40</td>
+          <td class="bold">ES</td>
+          <td class="nowrap"><span style="color:#d97706;font-weight:600;">★★☆</span></td>
+          <td style="font-weight:500;">Subasta de bonos españoles a 5 años</td>
+          <td class="mono right">-</td>
+          <td class="mono right muted">3,475%</td>
+        </tr>
+        
+
+        <tr>
+          <td class="mono nowrap">Jue 17 10:40</td>
+          <td class="bold">ES</td>
+          <td class="nowrap"><span style="color:#d97706;font-weight:600;">★★☆</span></td>
+          <td style="font-weight:500;">Subasta de obligaciones del Estado a 10 años</td>
+          <td class="mono right">-</td>
+          <td class="mono right muted">3,802%</td>
+        </tr>
+        
+
+        <tr>
+          <td class="mono nowrap">Jue 17 17:30</td>
+          <td class="bold">US</td>
+          <td class="nowrap"><span style="color:#d97706;font-weight:600;">★★☆</span></td>
+          <td style="font-weight:500;">Subasta de deuda 4 semanas (T-Bill)</td>
+          <td class="mono right">-</td>
+          <td class="mono right muted">4,105%</td>
+        </tr>
+        
+
+        <tr>
+          <td class="mono nowrap">Jue 17 17:30</td>
+          <td class="bold">US</td>
+          <td class="nowrap"><span style="color:#d97706;font-weight:600;">★★☆</span></td>
+          <td style="font-weight:500;">Subasta de bonos a 8 semanas</td>
+          <td class="mono right">-</td>
+          <td class="mono right muted">4,200%</td>
         </tr>
         
             </tbody>
@@ -1469,8 +3608,8 @@
 
         <div class="cat-block">
           <div class="cat-header">
-            <span>8. Festivos de Mercado</span>
-            <span class="cat-count">1 eventos</span>
+            <span>8. Posicionamiento de Grandes Fondos (CFTC — Vie 21:30)</span>
+            <span class="cat-count">18 eventos</span>
           </div>
           <table>
             <thead>
@@ -1486,12 +3625,182 @@
             <tbody>
               
         <tr>
-          <td class="mono nowrap">Miércoles Todo el día</td>
-          <td class="bold">ZA</td>
-          <td class="nowrap"><span style="color:#64748b;font-weight:600;">Festivo</span></td>
-          <td style="font-weight:500;">Sudáfrica - Día de la Reconciliación</td>
+          <td class="mono nowrap">Vie 18 21:30</td>
+          <td class="bold">UK</td>
+          <td class="nowrap"><span style="color:#64748b;">★☆☆</span></td>
+          <td style="font-weight:500;">Posiciones netas especulativas en el GBP de la CFTC</td>
           <td class="mono right">-</td>
-          <td class="mono right muted">-</td>
+          <td class="mono right muted">-10,7K</td>
+        </tr>
+        
+
+        <tr>
+          <td class="mono nowrap">Vie 18 21:30</td>
+          <td class="bold">US</td>
+          <td class="nowrap"><span style="color:#64748b;">★☆☆</span></td>
+          <td style="font-weight:500;">Posiciones netas especulativas en el S&amp;P 500 de la CFTC</td>
+          <td class="mono right">-</td>
+          <td class="mono right muted">-68,5K</td>
+        </tr>
+        
+
+        <tr>
+          <td class="mono nowrap">Vie 18 21:30</td>
+          <td class="bold">US</td>
+          <td class="nowrap"><span style="color:#64748b;">★☆☆</span></td>
+          <td style="font-weight:500;">Posiciones netas especulativas en el Nasdaq 100 de la CFTC</td>
+          <td class="mono right">-</td>
+          <td class="mono right muted">27,9K</td>
+        </tr>
+        
+
+        <tr>
+          <td class="mono nowrap">Vie 18 21:30</td>
+          <td class="bold">US</td>
+          <td class="nowrap"><span style="color:#64748b;">★☆☆</span></td>
+          <td style="font-weight:500;">Posiciones netas especulativas en el oro de la CFTC</td>
+          <td class="mono right">-</td>
+          <td class="mono right muted">160,3K</td>
+        </tr>
+        
+
+        <tr>
+          <td class="mono nowrap">Vie 18 21:30</td>
+          <td class="bold">US</td>
+          <td class="nowrap"><span style="color:#64748b;">★☆☆</span></td>
+          <td style="font-weight:500;">Posiciones netas especulativas en el petróleo de la CFTC</td>
+          <td class="mono right">-</td>
+          <td class="mono right muted">41,9K</td>
+        </tr>
+        
+
+        <tr>
+          <td class="mono nowrap">Vie 18 21:30</td>
+          <td class="bold">US</td>
+          <td class="nowrap"><span style="color:#64748b;">★☆☆</span></td>
+          <td style="font-weight:500;">Posiciones netas especulativas del aluminio del CFTC</td>
+          <td class="mono right">-</td>
+          <td class="mono right muted">-2,4K</td>
+        </tr>
+        
+
+        <tr>
+          <td class="mono nowrap">Vie 18 21:30</td>
+          <td class="bold">US</td>
+          <td class="nowrap"><span style="color:#64748b;">★☆☆</span></td>
+          <td style="font-weight:500;">Posiciones netas especulativas en el cobre de la CFTC</td>
+          <td class="mono right">-</td>
+          <td class="mono right muted">11,8K</td>
+        </tr>
+        
+
+        <tr>
+          <td class="mono nowrap">Vie 18 21:30</td>
+          <td class="bold">US</td>
+          <td class="nowrap"><span style="color:#64748b;">★☆☆</span></td>
+          <td style="font-weight:500;">Posiciones netas especulativas en la plata de la CFTC</td>
+          <td class="mono right">-</td>
+          <td class="mono right muted">12,6K</td>
+        </tr>
+        
+
+        <tr>
+          <td class="mono nowrap">Vie 18 21:30</td>
+          <td class="bold">US</td>
+          <td class="nowrap"><span style="color:#64748b;">★☆☆</span></td>
+          <td style="font-weight:500;">Posiciones netas especulativas del gas natural del CFTC</td>
+          <td class="mono right">-</td>
+          <td class="mono right muted">-254,5K</td>
+        </tr>
+        
+
+        <tr>
+          <td class="mono nowrap">Vie 18 21:30</td>
+          <td class="bold">US</td>
+          <td class="nowrap"><span style="color:#64748b;">★☆☆</span></td>
+          <td style="font-weight:500;">Posiciones netas especulativas sobre trigo del CFTC</td>
+          <td class="mono right">-</td>
+          <td class="mono right muted">-60,8K</td>
+        </tr>
+        
+
+        <tr>
+          <td class="mono nowrap">Vie 18 21:30</td>
+          <td class="bold">US</td>
+          <td class="nowrap"><span style="color:#64748b;">★☆☆</span></td>
+          <td style="font-weight:500;">Posiciones netas especulativas sobre maíz del CFTC</td>
+          <td class="mono right">-</td>
+          <td class="mono right muted">-3,9K</td>
+        </tr>
+        
+
+        <tr>
+          <td class="mono nowrap">Vie 18 21:30</td>
+          <td class="bold">US</td>
+          <td class="nowrap"><span style="color:#64748b;">★☆☆</span></td>
+          <td style="font-weight:500;">Posiciones netas especulativas sobre soja del CFTC</td>
+          <td class="mono right">-</td>
+          <td class="mono right muted">154,0K</td>
+        </tr>
+        
+
+        <tr>
+          <td class="mono nowrap">Vie 18 21:30</td>
+          <td class="bold">CA</td>
+          <td class="nowrap"><span style="color:#64748b;">★☆☆</span></td>
+          <td style="font-weight:500;">Posiciones netas especulativas en el CAD de la CFTC</td>
+          <td class="mono right">-</td>
+          <td class="mono right muted">-105,0K</td>
+        </tr>
+        
+
+        <tr>
+          <td class="mono nowrap">Vie 18 21:30</td>
+          <td class="bold">CH</td>
+          <td class="nowrap"><span style="color:#64748b;">★☆☆</span></td>
+          <td style="font-weight:500;">Posiciones netas especulativas en el CHF de la CFTC</td>
+          <td class="mono right">-</td>
+          <td class="mono right muted">-20,5K</td>
+        </tr>
+        
+
+        <tr>
+          <td class="mono nowrap">Vie 18 21:30</td>
+          <td class="bold">AU</td>
+          <td class="nowrap"><span style="color:#64748b;">★☆☆</span></td>
+          <td style="font-weight:500;">Posiciones netas especulativas en el AUD de la CFTC</td>
+          <td class="mono right">-</td>
+          <td class="mono right muted">-95,8K</td>
+        </tr>
+        
+
+        <tr>
+          <td class="mono nowrap">Vie 18 21:30</td>
+          <td class="bold">JP</td>
+          <td class="nowrap"><span style="color:#64748b;">★☆☆</span></td>
+          <td style="font-weight:500;">Posiciones netas especulativas en el JPY de la CFTC</td>
+          <td class="mono right">-</td>
+          <td class="mono right muted">40,6K</td>
+        </tr>
+        
+
+        <tr>
+          <td class="mono nowrap">Vie 18 21:30</td>
+          <td class="bold">NZ</td>
+          <td class="nowrap"><span style="color:#64748b;">★☆☆</span></td>
+          <td style="font-weight:500;">Posiciones netas especulativas en el NZD de la CFTC</td>
+          <td class="mono right">-</td>
+          <td class="mono right muted">-52,1K</td>
+        </tr>
+        
+
+        <tr>
+          <td class="mono nowrap">Vie 18 21:30</td>
+          <td class="bold">EU</td>
+          <td class="nowrap"><span style="color:#64748b;">★☆☆</span></td>
+          <td style="font-weight:500;">Posiciones netas especulativas en el EUR de la CFTC</td>
+          <td class="mono right">-</td>
+          <td class="mono right muted">-82,5K</td>
         </tr>
         
             </tbody>
@@ -1499,7 +3808,7 @@
         </div>
         
 
-  <!-- ==================== PÁGINA 8-9: LAS NOTICIAS MÁS RELEVANTES Y SU IMPACTO ==================== -->
+  <!-- ==================== LAS NOTICIAS MÁS RELEVANTES DEBAJO DEL CALENDARIO ==================== -->
   <div class="page-break"></div>
   <h2 class="sec-title">7. Las Noticias Más Relevantes y Cómo Afectan a Cada Activo</h2>
 
@@ -1508,7 +3817,7 @@
       <div class="news-title">1. Decisión del Banco de Inglaterra (BoE) — El evento más incierto</div>
       <div class="news-when" style="color:#b91c1c;background:#fef2f2;border-color:#fecaca;">Jue 17 • 13:00 Mad ★★★</div>
     </div>
-    <div class="news-desc">Solo 34 de 60 economistas esperan subida del 4,00% al <strong>4,25%</strong>. Salarios (mar 08:00) e IPC UK (mié 08:00, esp. 3,7%) decidirán el voto.</div>
+    <div class="news-desc">Consenso dividido: se espera subida al <strong>4,25%</strong> (ant. 4,00%) con previsión de <strong>6 votos a favor</strong> (ant. 9). Salarios (mar 08:00) e IPC UK (mié 08:00, esp. 3,7%) decidirán el voto.</div>
     <div class="impact-grid">
       <div class="impact-item"><strong style="color:#1d4ed8;">Divisas (GBP y EUR/GBP):</strong> Subida a 4,25% dispara a la Libra; pausa en 4,00% provoca caída brusca.</div>
       <div class="impact-item"><strong style="color:#475569;">Bonos (Gilts) y FTSE:</strong> Una pausa genera rally en bonos británicos; una subida presiona a la bolsa local.</div>
@@ -1517,65 +3826,65 @@
 
   <div class="news-card news-card-high avoid-break">
     <div class="news-head">
-      <div class="news-title">2. Banco Central Europeo (BCE) y Rueda de Prensa de Lagarde</div>
-      <div class="news-when" style="color:#1d4ed8;background:#eff6ff;border-color:#bfdbfe;">Jue 17 • 14:15 &amp; 14:45 Mad ★★★</div>
+      <div class="news-title">2. Banco Central Europeo (BCE), IPC Zona Euro e Ifo Alemania</div>
+      <div class="news-when" style="color:#1d4ed8;background:#eff6ff;border-color:#bfdbfe;">Jue 17 • 10:00, 11:00, 14:15 &amp; 14:45 Mad ★★★</div>
     </div>
-    <div class="news-desc">La subida de +25 pb al <strong>2,75%</strong> está descontada al 100% (73/73). El mercado mirará si Lagarde promete más alzas en 2027 o pausa por debilidad industrial.</div>
+    <div class="news-desc">Por la mañana salen Ifo Alemania (<strong>90,7</strong>) e IPC Zona Euro (<strong>3,7% a/a</strong>, suby. 2,4%). A las 14:15 el BCE sube depósito al <strong>2,75%</strong> (principal 2,90%) y habla Lagarde (14:45).</div>
     <div class="impact-grid">
-      <div class="impact-item"><strong style="color:#1d4ed8;">Divisas (EUR/USD):</strong> Riesgo de "comprar el rumor, vender la noticia" si Lagarde suena cauta.</div>
-      <div class="impact-item"><strong style="color:#15803d;">Bonos y Bolsa UE:</strong> Tono cauto alivia primas en Francia (131 pb) y Bélgica; tono duro golpea al DAX.</div>
+      <div class="impact-item"><strong style="color:#1d4ed8;">Divisas (EUR/USD):</strong> Riesgo de "comprar el rumor, vender la noticia" si Lagarde suena cauta (CFTC: -82,5K cortos).</div>
+      <div class="impact-item"><strong style="color:#15803d;">Bonos y Bolsa UE:</strong> Tono cauto alivia primas en España (subastas 10:40) y Francia (131 pb); tono duro golpea al DAX.</div>
     </div>
   </div>
 
   <div class="news-card news-card-high avoid-break">
     <div class="news-head">
-      <div class="news-title">3. Banco de Japón (BoJ) y Rueda de Prensa de Ueda + Quadruple Witching</div>
-      <div class="news-when" style="color:#b45309;background:#fffbeb;border-color:#fde68a;">Vie 18 • ~04:00 &amp; ~07:30 Mad ★★★</div>
+      <div class="news-title">3. IPC Japón (00:30), Banco de Japón (04:00) y Quadruple Witching</div>
+      <div class="news-when" style="color:#b45309;background:#fffbeb;border-color:#fde68a;">Vie 18 • 00:30, 04:00 &amp; 07:30 Mad ★★★</div>
     </div>
-    <div class="news-desc">Consenso 70/70 en subida al <strong>1,50%</strong> (precios mayoristas +7,7%). Coincide con el vencimiento trimestral de opciones (12–13h EU / 15:30–22h US).</div>
+    <div class="news-desc">De madrugada sale el IPC subyacente de Japón (<strong>2,6% esp.</strong> vs 2,2% ant.), seguido del BoJ subiendo al <strong>1,50%</strong> (04:00) y rueda de prensa (07:30). Todo en pleno vencimiento trimestral de opciones.</div>
     <div class="impact-grid">
-      <div class="impact-item"><strong style="color:#1d4ed8;">Divisas (USD/JPY):</strong> Si Ueda abre la puerta a 1,75%+, el Yen se dispara y rompe 161,38 a la baja.</div>
+      <div class="impact-item"><strong style="color:#1d4ed8;">Divisas (USD/JPY):</strong> Si el IPC sorprende arriba y Ueda abre puerta a 1,75%+, el Yen se dispara y rompe 161,38.</div>
       <div class="impact-item"><strong style="color:#b91c1c;">Bolsas Globales:</strong> Desarme de carry trade en yen junto al vencimiento trimestral amplificaría caídas.</div>
     </div>
   </div>
 
   <div class="news-card avoid-break">
     <div class="news-head">
-      <div class="news-title">4. IPP (Mar 15) y Ventas Minoristas de EE. UU. (Mié 16)</div>
-      <div class="news-when">Mar 15 &amp; Mié 16 • 14:30 Mad ★★★</div>
+      <div class="news-title">4. IPP (Mar 15), Ventas Minoristas (Mié 16) y Philly Fed / Michigan</div>
+      <div class="news-when">Mar 15, Mié 16, Jue 17 &amp; Vie 18 ★★★</div>
     </div>
-    <div class="news-desc">IPP esp. -0,2% m/m (suby. 0,2%) y Ventas Minoristas esp. 0,0% m/m (suby. -0,1%). Sin PCE esta semana, fijan la apuesta de subida Fed en enero (~74%).</div>
+    <div class="news-desc">IPP esp. <strong>-0,2% m/m</strong> (suby. 0,2%, anual 6,5%), Ventas Minoristas esp. <strong>0,0% m/m</strong> (suby. -0,1%), Philly Fed (<strong>11,8</strong> vs 6,3), Subsidios (<strong>195K</strong>) y U. Michigan (<strong>55,7</strong>, infl. 1A 3,5%).</div>
     <div class="impact-grid">
-      <div class="impact-item"><strong style="color:#1d4ed8;">USD y Bonos US:</strong> IPP subyacente &gt;0,2% refuerza al USD; ventas &lt;-0,3% desatan miedo a recesión.</div>
-      <div class="impact-item"><strong style="color:#15803d;">Bolsa y Oro:</strong> Estanflación (IPP alto + ventas bajas) es tóxica para acciones y positiva para el Oro.</div>
+      <div class="impact-item"><strong style="color:#1d4ed8;">USD y Bonos US:</strong> IPP/Philly Fed fuertes refuerzan al USD y subida Fed en enero (~74%); ventas débiles presionan bonos al alza.</div>
+      <div class="impact-item"><strong style="color:#15803d;">Bolsa y Oro:</strong> Estanflación (precios altos + consumo plano) es tóxica para acciones y positiva para el Oro.</div>
     </div>
   </div>
 
   <div class="news-card avoid-break">
     <div class="news-head">
-      <div class="news-title">5. Cena Trump–Xi (G20 Miami) y Resultados de Oracle y Micron</div>
-      <div class="news-when">Lun 14 &amp; Jue 17 &gt;22h / Madrug. Mié 16</div>
+      <div class="news-title">5. Tankan Japón, Crédito China, Cena Trump–Xi y Oracle/Micron</div>
+      <div class="news-when">Lun 14 – Jue 17 (IA y Asia)</div>
     </div>
-    <div class="news-desc">Oracle (lun 14 AMC) y Micron (jue 17 AMC) miden la salud del gasto en IA, mientras Trump y Xi cenan con chips de Nvidia, tierras raras y tregua 10/01 en juego.</div>
+    <div class="news-desc">Tankan 4T Japón (<strong>26 vs 24</strong>), Financiación social China (<strong>1.925B vs 1.150B</strong>), Oracle (lun &gt;22h), Micron (jue &gt;22h) y cena Trump–Xi (madrugada mié 16) con chips y tregua 10/01 en juego.</div>
     <div class="impact-grid">
       <div class="impact-item"><strong style="color:#15803d;">Nasdaq y Semiconductores:</strong> Guías débiles + silencio en Miami prolongan la corrección tech.</div>
-      <div class="impact-item"><strong style="color:#b45309;">CNH y AUD:</strong> Cualquier señal de prórroga arancelaria daría alivio inmediato a divisas asiáticas.</div>
+      <div class="impact-item"><strong style="color:#b45309;">CNH, AUD y Cobre:</strong> Crédito chino fuerte y distensión en Miami impulsarían metales y divisas oceánicas.</div>
     </div>
   </div>
 
-  <!-- ==================== PÁGINA 10: 6 TRADES AUDITADOS ESTILO J.P. MORGAN ==================== -->
+  <!-- ==================== MESA DE TRADING ESTILO J.P. MORGAN ==================== -->
   <div class="page-break"></div>
   <h2 class="sec-title">8. Mesa de Trading (Estilo J.P. Morgan) — 6 Operaciones Auditadas</h2>
-  <p style="margin:0 0 10px 0;font-size:11.5px;color:#334155;">Operaciones validadas por el <strong>Auditor Crítico</strong> (con fechas corregidas en hora de Madrid, stops independientes, objetivos claros y control de correlación). <em>Análisis educativo, no asesoramiento financiero.</em></p>
+  <p style="margin:0 0 10px 0;font-size:11.2px;color:#334155;">Operaciones validadas por el <strong>Auditor Crítico</strong> con los datos completos de Investing.com, CFTC actualizados y horarios exactos de Madrid (UTC+1). <em>Análisis educativo, no asesoramiento financiero.</em></p>
 
   <div class="news-card news-card-high avoid-break">
     <div class="news-head">
       <div class="news-title">Trade 1: USD/JPY — Corto Táctico (Rechazo 161,74–161,95 o Ruptura BoJ)</div>
       <div class="news-when" style="color:#b91c1c;background:#fef2f2;border-color:#fecaca;">Lun 14 – Vie 18 • 04:05 Mad</div>
     </div>
-    <div class="news-desc"><strong>Entrada A (pre-BoJ):</strong> Rechazo en <strong>161,74–161,95</strong> (Stop: <strong>162,45</strong> | Obj: <strong>159,50 / 158,50</strong>).<br><strong>Entrada B (post-BoJ vie 04:05 Mad):</strong> Solo si rompe <strong>160,50</strong> a la baja tras Ueda duro (Stop propio: <strong>161,20</strong> | Obj: <strong>158,50</strong>).</div>
+    <div class="news-desc"><strong>Entrada A (pre-BoJ):</strong> Rechazo en <strong>161,74–161,95</strong> (Stop: <strong>162,45</strong> | Obj: <strong>159,50 / 158,50</strong>).<br><strong>Entrada B (post-IPC JP 00:30 / BoJ 04:05 Mad):</strong> Solo si rompe <strong>160,50</strong> a la baja tras IPC ≥2,6% y Ueda duro (Stop propio: <strong>161,20</strong> | Obj: <strong>158,50</strong>).</div>
     <div class="impact-grid">
-      <div class="impact-item"><strong style="color:#15803d;">Tesis:</strong> Carry trade saturado; Ueda duro por precios mayoristas (+7,7%) o riesgo en bolsas activa cierre rápido de largos.</div>
+      <div class="impact-item"><strong style="color:#15803d;">Tesis:</strong> Tankan sólido (26 vs 24) + IPC subyacente JP acelerando (2,6% vs 2,2%) dan argumentos a Ueda para sonar duro.</div>
       <div class="impact-item"><strong style="color:#b91c1c;">Gestión Vie 18:</strong> Reducir tamaño al 50% antes del jue 22:00 Mad (o usar Put Spread) por riesgo de gap en madrugada.</div>
     </div>
   </div>
@@ -1585,9 +3894,9 @@
       <div class="news-title">Trade 2: EUR/GBP — Corto Condicionado a Subida del BoE</div>
       <div class="news-when" style="color:#15803d;background:#f0fdf4;border-color:#bbf7d0;">Jue 17 • 13:05 – 14:00 Mad</div>
     </div>
-    <div class="news-desc"><strong>Regla estricta:</strong> Ejecutar <strong>solo si el BoE sube a 4,25% a las 13:00 Mad</strong> con votación sólida (≥6-3). <strong>NO ejecutar</strong> si pausa en 4,00%. Objetivo: <strong>-60 a -80 pips</strong> | Stop: <strong>+45 pips</strong> (cerrar o ajustar antes de Lagarde 14:45 Mad).</div>
+    <div class="news-desc"><strong>Regla estricta:</strong> Ejecutar <strong>solo si el BoE sube a 4,25% a las 13:00 Mad</strong> con votación sólida (≥6 votos a favor). <strong>NO ejecutar</strong> si pausa en 4,00%. Objetivo: <strong>-60 a -80 pips</strong> | Stop: <strong>+45 pips</strong> (ajustar antes de Lagarde 14:45).</div>
     <div class="impact-grid">
-      <div class="impact-item"><strong style="color:#15803d;">Tesis:</strong> Asimetría pura: BCE al 2,75% ya está al 100% en precio, mientras ~43% del mercado aún no descuenta la subida del BoE.</div>
+      <div class="impact-item"><strong style="color:#15803d;">Tesis:</strong> Asimetría pura: BCE al 2,75% ya está en precio, mientras ~43% del mercado aún no descuenta la subida del BoE.</div>
       <div class="impact-item"><strong style="color:#b91c1c;">Alerta de Correlación:</strong> Evitar sumar riesgo completo con el Trade 4 (doble exposición corta en EUR ante Lagarde).</div>
     </div>
   </div>
@@ -1597,10 +3906,10 @@
       <div class="news-title">Trade 3: USD/CAD — Corto Condicionado a Sorpresa Alcista en IPC Canadá</div>
       <div class="news-when" style="color:#1d4ed8;background:#eff6ff;border-color:#bfdbfe;">Lun 14 • 14:35 – 16:30 Mad</div>
     </div>
-    <div class="news-desc"><strong>Regla corregida:</strong> Con consenso en <strong>-0,4% m/m</strong>, NO vender a ciegas si el dato sale débil. Entrar corto en <strong>1,4140–1,4175</strong> solo si el IPC supera el -0,4% m/m (o rechazo técnico en 1,4175). <strong>Obj:</strong> 1,4020–1,3980 | <strong>Stop:</strong> 1,4215.</div>
+    <div class="news-desc"><strong>Regla corregida:</strong> Con consenso en <strong>-0,4% m/m</strong> y CFTC CAD muy cargado en corto (<strong>-105,0K</strong>), NO vender USD/CAD si el IPC sale débil. Entrar corto en <strong>1,4140–1,4175</strong> solo si el IPC supera el -0,4% m/m. <strong>Obj:</strong> 1,4020–1,3980 | <strong>Stop:</strong> 1,4215.</div>
     <div class="impact-grid">
-      <div class="impact-item"><strong style="color:#15803d;">Tesis:</strong> Un IPC firme valida la reciente subida del BoC a 2,75% y atrae compras de CAD si el crudo rebota.</div>
-      <div class="impact-item"><strong style="color:#b91c1c;">Gestión:</strong> Reducir posición antes del IPP EE. UU. (<strong>mar 15, 14:30</strong>) y Ventas Minoristas (<strong>mié 16, 14:30</strong>).</div>
+      <div class="impact-item"><strong style="color:#15803d;">Tesis:</strong> Un IPC firme activa cierre de cortos extremos en CAD (-105K) y valida la subida del BoC al 2,75%.</div>
+      <div class="impact-item"><strong style="color:#b91c1c;">Gestión:</strong> Reducir posición antes del IPP EE. UU. (<strong>mar 15, 14:30</strong>), Ventas Minoristas US (<strong>mié 16, 14:30</strong>) y Ventas CA (<strong>vie 18, 14:30</strong>).</div>
     </div>
   </div>
 
@@ -1612,7 +3921,7 @@
     <div class="news-desc"><strong>Entrada:</strong> Zona de resistencia <strong>1,0820–1,0860</strong> (canal bajista desde ~1,078). <strong>Obj:</strong> 1,0700 / 1,0667 | <strong>Stop:</strong> Cierre diario &gt;<strong>1,0905</strong>.</div>
     <div class="impact-grid">
       <div class="impact-item"><strong style="color:#15803d;">Tesis:</strong> "Sell the fact" tras subida del BCE + crisis fiscal en Bélgica (113,4% deuda) y Francia (OAT 4,48%, prima 131 pb).</div>
-      <div class="impact-item"><strong style="color:#b91c1c;">Riesgo:</strong> Ventas minoristas US muy débiles que hundan al USD o Lagarde sorprendiendo con ciclo agresivo en 2027.</div>
+      <div class="impact-item"><strong style="color:#b91c1c;">Riesgo:</strong> Ventas minoristas US muy débiles que hundan al USD o IPC Zona Euro + Lagarde sorprendiendo al alza el jueves.</div>
     </div>
   </div>
 
